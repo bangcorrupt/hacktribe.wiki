@@ -12,7 +12,9 @@ App loaded to external RAM at 0xc0000000.
 
 ## RPi and OpenOCD
 
-### Install OpenOCD and connect RPi GPIO to e2 CPU JTAG  Header (J9).
+### Install and Setup
+
+Install OpenOCD and connect RPi GPIO to e2 CPU JTAG  Header (J9).
 		
 **RPi / OpenOCD:**
 
@@ -27,7 +29,9 @@ App loaded to external RAM at 0xc0000000.
 
 <br/>
 
-### Prepare SD card with SYSTEM.VSB at correct path for device.
+### Prepare SD Card
+
+Prepare SD card with SYSTEM.VSB at correct path for device.
 
 _(Ensure SYSTEM.VSB is correct firmware for device as it was from the factory)._
 	
@@ -42,7 +46,9 @@ _(Ensure SYSTEM.VSB is correct firmware for device as it was from the factory)._
 		
 <br/>
 
-### Halt processor in bootloader (0x80nnnnnn), before hand off to app (0xc0000000).
+### Halt Processor
+
+Halt processor in bootloader (0x80nnnnnn), before hand off to app (0xc0000000).
 
 I haven't figured out resetting the CPU via JTAG.  Halt in the bootloader before handing off to the app by pressing the power button at the same time as (or very slightly after) executing the openocd command.  Processor will halt when openocd connects.
 		
@@ -54,7 +60,9 @@ Output from openocd command will show the address halted at.
 
 <br/>
 
-### Connect to the telnet server provided by OpenOCD.
+### Connect to server
+
+Connect to the telnet server provided by OpenOCD.
 
 Set a breakpoint at 0xc0000000 and continue.
 	
@@ -63,6 +71,7 @@ At breakpoint, load bytes from SYSTEM.VSB[0x100:] to 0xc0000000, then continue.
 <br/>
 
 ### Write Firmware	
+
 Once booted, use built in firmware update function to write firmware to flash.
 
 <br/>
