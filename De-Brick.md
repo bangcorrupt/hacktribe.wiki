@@ -52,11 +52,12 @@ Output from openocd command will show the address halted at.
 
 
 ### Connect to the telnet server provided by OpenOCD.
-	
+
 Set a breakpoint at 0xc0000000 and continue.
 	
 At breakpoint, load bytes from SYSTEM.VSB[0x100:] to 0xc0000000, then continue.
-	
+
+### Write Firmware	
 Once booted, use built in firmware update function to write firmware to flash.
 	
 
