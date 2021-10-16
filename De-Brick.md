@@ -14,15 +14,15 @@ App loaded to external RAM at 0xc0000000.
 
 ### Install OpenOCD and connect RPi GPIO to e2 CPU JTAG  Header (J9).
 		
-#### RPi / OpenOCD:
+**RPi / OpenOCD:**
 
 * https://iosoft.blog/2019/01/28/raspberry-pi-openocd
 * https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi/overview
 		
-#### e2 J9:
+**e2 J9:**
 * https://4.bp.blogspot.com/-kc4eZ1IID-k/VcfOYaU08aI/AAAAAAAAAqk/2kCErwdJcXc/s1600/IMG_9288.JPG
 		
-#### Config files:
+**Config files:**
 * https://github.com/bangcorrupt/hacktribe/tree/master/openocd
 
 ### Prepare SD card with SYSTEM.VSB at correct path for device.
