@@ -27,14 +27,14 @@ App loaded to external RAM at 0xc0000000.
 
 ### Prepare SD card with SYSTEM.VSB at correct path for device.
 
-**_(Ensure SYSTEM.VSB is correct firmware for device as it was from the factory)._**
+_(Ensure SYSTEM.VSB is correct firmware for device as it was from the factory)._
 	
-#### Factory Synth (e2, grey or blue):
+**Factory Synth (e2, grey or blue):**
 
 `KORG/electribe/System/SYSTEM.VSB`
 		
 
-#### Factory Sampler (e2s, black or red):
+**Factory Sampler (e2s, black or red):**
 
 `KORG/'electribe sampler'/System/SYSTEM.VSB`
 		
@@ -42,11 +42,7 @@ App loaded to external RAM at 0xc0000000.
 
 ### Halt processor in bootloader (0x80nnnnnn), before hand off to app (0xc0000000).
 
-I haven't figured out resetting the CPU via JTAG.  
-
-Halt in the bootloader before handing off to the app by pressing the power button at the same time as (or very slightly after) executing the openocd command.
-		
-Processor will halt when openocd connects.
+I haven't figured out resetting the CPU via JTAG.  Halt in the bootloader before handing off to the app by pressing the power button at the same time as (or very slightly after) executing the openocd command.  Processor will halt when openocd connects.
 		
 Output from openocd command will show the address halted at.  
 
