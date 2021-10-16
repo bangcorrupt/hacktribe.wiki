@@ -11,7 +11,8 @@ Electribe 2 hacks, based on sampler firmware version 2.02.
 - Custom init pattern
 - Supports synth and sampler hardware
 
-
+## How To
+See https://github.com/bangcorrupt/hacktribe/wiki/Firmware-Patch
 
 ## License
 Contents of `patch` and `samples` directories are not open source and are not covered the GPL.
