@@ -1,5 +1,3 @@
-# Electribe 2 De-Brick Guide
-
 ## Intro
 
 Built in firmware update function writes app (SYSTEM.VSB[0x100:]) to flash.
