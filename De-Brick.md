@@ -8,6 +8,8 @@ Secondary Bootloader (SBL) loaded to on-chip RAM at 0x80000000.
 
 App loaded to external RAM at 0xc0000000.
 
+<br/>
+
 ## RPi and OpenOCD
 
 ### Install OpenOCD and connect RPi GPIO to e2 CPU JTAG  Header (J9).
@@ -23,6 +25,8 @@ App loaded to external RAM at 0xc0000000.
 **Config files:**
 * https://github.com/bangcorrupt/hacktribe/tree/master/openocd
 
+<br/>
+
 ### Prepare SD card with SYSTEM.VSB at correct path for device.
 
 _(Ensure SYSTEM.VSB is correct firmware for device as it was from the factory)._
@@ -36,7 +40,7 @@ _(Ensure SYSTEM.VSB is correct firmware for device as it was from the factory)._
 
 `KORG/'electribe sampler'/System/SYSTEM.VSB`
 		
-
+<br/>
 
 ### Halt processor in bootloader (0x80nnnnnn), before hand off to app (0xc0000000).
 
@@ -48,6 +52,7 @@ Output from openocd command will show the address halted at.
 
 * If it begins with 0xc we're in external RAM in the app (try again).
 
+<br/>
 
 ### Connect to the telnet server provided by OpenOCD.
 
@@ -55,9 +60,12 @@ Set a breakpoint at 0xc0000000 and continue.
 	
 At breakpoint, load bytes from SYSTEM.VSB[0x100:] to 0xc0000000, then continue.
 
+<br/>
+
 ### Write Firmware	
 Once booted, use built in firmware update function to write firmware to flash.
-	
+
+<br/>
 
 ## RPi and FlashROM
 
