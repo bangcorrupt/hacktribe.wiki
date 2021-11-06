@@ -15,7 +15,7 @@ Electribe 2 hacks, based on sampler firmware version 2.02.
 See **[[Firmware Patch|Firmware Patch]]**
 
 ## What If?
-See **[[De Brick|De Brick]]**
+See **[[Debrick|Debrick]]**
 
 ## License
 Contents of `patch` and `samples` directories are not open source and are not covered the GPL.
