@@ -22,6 +22,7 @@ Complete **only** [Prepare SD Card](#Prepare-SD-Card) step and reboot.
 
 Device should flash back to factory firmware.  
 
+<br/>
 
 ### Screen lights up
 
@@ -29,6 +30,7 @@ If the screen lights up but displays nothing, the secondary bootloader (SBL) is 
 
 Complete all steps in [RPi and OpenOCD](#RPi-and-OpenOCD) section.
 
+<br/>
 
 ### No visible response
 
