@@ -1,5 +1,13 @@
 ## How To
 
+Clone the repo, including submodules:
+
+    git clone --recursive https://github.com/bangcorrupt/hacktribe.git
+    cd hacktribe
+
+Download Electribe Sampler firmware version 2.02 and move `SYSTEM.VSB` to `hacktribe` directory
+
+
 Apply patch to Electribe Sampler firmware version 2.02 only:
 
     sha256sum -c hash/SYSTEM.VSB.sha
