@@ -1,3 +1,5 @@
+## How To
+
 Clone the repo, including submodules:
 
     git clone --recursive https://github.com/bangcorrupt/hacktribe.git
