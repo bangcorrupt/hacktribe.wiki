@@ -32,4 +32,4 @@ Follow the usual firmware update procedure.
 
 Remove any e2sSample.all files from the `KORG/electribe sampler/Sample` directory before first boot into hacktribe.
 
-Immediately after first boot, import `samples/hacktribe-blank-e2sSample.all` to prevent memory errors when saving samples. (See [#9](/../../issues/9)).
+Immediately after first boot, import `samples/hacktribe-blank-e2sSample.all`, then Export All Samples to prevent memory errors when saving samples. (See [#9](/../../issues/9)).
