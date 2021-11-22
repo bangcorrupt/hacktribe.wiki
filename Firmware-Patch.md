@@ -28,10 +28,6 @@ Move `hacked-SYSTEM.VSB` to SD card `System` directory and rename to `SYSTEM.VSB
 
 Follow the usual firmware update procedure.
 
-**IMPORTANT:** 
+Use `samples/hacktribe-blank-e2sSample.all` to free up sampling time.
 
-Remove any `e2sSample.all` files from the `KORG/electribe sampler/Sample` directory before first boot into hacktribe.
-
-Immediately after first boot, import `samples/hacktribe-blank-e2sSample.all`, then Export All Samples.  
-
-This should prevent memory errors when saving samples. (See [#9](/../../issues/9)).
+See [Bugs](../../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
