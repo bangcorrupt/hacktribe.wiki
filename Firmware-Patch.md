@@ -26,6 +26,8 @@ Set custom init pattern (optional):
 
 Move hacked-SYSTEM.VSB to SD card `System` directory and rename to SYSTEM.VSB.
 
+Follow the usual firmware update procedure.
+
 **IMPORTANT:** 
 
 Remove any e2sSample.all files from the `KORG/electribe sampler/Sample` directory before first boot into hacktribe.
