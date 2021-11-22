@@ -30,4 +30,4 @@ Follow the usual firmware update procedure.
 
 Use `samples/hacktribe-blank-e2sSample.all` to free up sampling time.
 
-See [Bugs](../../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
+See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
