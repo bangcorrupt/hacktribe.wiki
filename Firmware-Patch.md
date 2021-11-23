@@ -14,7 +14,7 @@ Apply patch to Electribe Sampler firmware version 2.02 only:
     bspatch SYSTEM.VSB hacked-SYSTEM.VSB patch/hacktribe-2.patch
     sha256sum -c hash/hacked-SYSTEM.VSB.sha
 
-Make sure boths checksums match, otherwise you get a brick.
+Make sure both checksums match, otherwise you get a brick.
 
 You should see:
 
