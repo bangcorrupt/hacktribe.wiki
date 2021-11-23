@@ -26,8 +26,12 @@ Set custom init pattern (optional):
 
 Move `hacked-SYSTEM.VSB` to SD card `System` directory and rename to `SYSTEM.VSB`.
 
-Follow the usual firmware update procedure.
+Remove `e2sSample.all` from 'Sample` directory, if present.
 
-Use `samples/hacktribe-blank-e2sSample.all` to free up sampling time.
+Follow the usual firmware update procedure and reboot.
+
+Export all samples and reboot again to free up sampling time.
+
+Any existing e2sSample.all files using sample slots below 523 need editing to start at slot 523 to prevent memory errors.
 
 See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
