@@ -22,7 +22,7 @@ You should see:
     hacked-SYSTEM.VSB: OK
 	
 
-Edit header if currently running synth firmware:
+Edit header (only if installing on e2 synth):
     
     python scripts/e2-header.py hacked-SYSTEM.VSB
 
