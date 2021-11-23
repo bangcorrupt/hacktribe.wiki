@@ -32,6 +32,6 @@ Follow the usual firmware update procedure and reboot.
 
 Export all samples and reboot again to free up sampling time.
 
-Any existing e2sSample.all files using sample slots below 523 need editing to start at slot 523 to prevent memory errors.
+Edit any existing e2sSample.all files to start at slot 523 to prevent memory errors.
 
 See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
