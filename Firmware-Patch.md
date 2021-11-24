@@ -1,5 +1,7 @@
 ## How To
 
+See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
+
 Clone the repo, including submodules:
 
     git clone --recursive https://github.com/bangcorrupt/hacktribe.git
@@ -40,5 +42,3 @@ Follow the usual firmware update procedure and reboot.
 Export all samples and reboot again.
 
 Edit any existing e2sSample.all files to start at slot 523 to prevent memory errors.
-
-See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
