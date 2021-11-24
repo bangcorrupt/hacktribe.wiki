@@ -42,3 +42,5 @@ Follow the usual firmware update procedure and reboot.
 Export all samples and reboot again.
 
 Edit any existing e2sSample.all files to start at slot 523 to prevent memory errors.
+
+Do not import samples to slots lower than 523.
