@@ -37,7 +37,7 @@ Remove `e2sSample.all` from `Sample` directory, if present.
 
 Follow the usual firmware update procedure and reboot.
 
-Export all samples and reboot again to free up sampling time.
+Export all samples and reboot again.
 
 Edit any existing e2sSample.all files to start at slot 523 to prevent memory errors.
 
