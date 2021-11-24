@@ -30,7 +30,7 @@ Edit header (only if installing on e2 synth):
 
 Set custom init pattern (optional):
 
-    python scripts/e2s-init-pat.py hacked-SYSTEM.VSB your-init-pat.e2spat
+    python scripts/e2s-init-pat.py hacked-SYSTEM.VSB your-init-pattern.e2spat
 
 
 Move `hacked-SYSTEM.VSB` to SD card `System` directory and rename to `SYSTEM.VSB`.
