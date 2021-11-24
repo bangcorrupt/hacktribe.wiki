@@ -26,7 +26,7 @@ Device should flash back to factory firmware.
 
 ### Screen lights up
 
-If the screen lights up but boot does not complete, the secondary bootloader (SBL) is probably fine but the app is corrupt.
+If the screen lights up but boot does not complete, the secondary bootloader (SBL) is probably ok but the app is corrupt.
 
 Complete all steps in [RPi and OpenOCD](#RPi-and-OpenOCD) section.
 
