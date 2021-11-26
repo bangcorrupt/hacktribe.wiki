@@ -38,3 +38,7 @@ Move `hacked-SYSTEM.VSB` to SD card `System` directory and rename to `SYSTEM.VSB
 Remove `e2sSample.all` from `Sample` directory, if present.
 
 Follow the usual firmware update procedure and reboot.
+
+Export all samples and reboot again.
+
+Edit any existing e2sSample.all files to start at slot >=501 to prevent memory errors.
