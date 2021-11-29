@@ -20,7 +20,9 @@ See **[[Firmware Patch|Firmware Patch]]**.
 See **[[Debrick|Debrick]]**.
 
 ## Wtf?
-If you have questions or need support, see **[Discussions](../discussions)**.
+See **[[FAQ|FAQ]]**.
+
+If you have more questions or need support, see **[Discussions](../discussions)**.
 
 If something is not working, post a bug report in the **[Issue Tracker](../issues)**.
 
