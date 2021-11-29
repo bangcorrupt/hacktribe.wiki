@@ -20,7 +20,7 @@ I don't know a lot about Windows. I found [bsdiff for Windows](https://www.pokor
 
 #### I think I found a bug.
 
-Post a bug report in the [Issues](../issues) section
+Post a bug report in the [Issues](../issues) section.
 
 <br/>
 
