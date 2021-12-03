@@ -27,6 +27,6 @@ If you have more questions or need support, see **[Discussions](../discussions)*
 If something is not working, post a bug report in the **[Issue Tracker](../issues)**.
 
 ## License
-Contents of `patch` and `content` directories are not open source and are not covered the GPL.
+Contents of `patch` directory is not open source and is not covered the GPL.
 
 All other files licensed AGPL-3.0 unless stated otherwise.
