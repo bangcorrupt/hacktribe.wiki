@@ -1,4 +1,4 @@
-## How To
+## Firmware Patch
 
 See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
 
