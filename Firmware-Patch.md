@@ -42,3 +42,24 @@ Follow the usual firmware update procedure and reboot.
 Export all samples and reboot again.
 
 Edit any existing e2sSample.all files to start at slot >=501 to prevent memory errors.
+
+<br/>
+
+## Factory Samples
+
+Add factory samples from e2 sampler:
+
+Install factory sampler firmware to sampler hardware (black or red).
+
+Boot without an SD card.
+
+Insert SD card and export all samples.
+
+Use a computer to edit the e2sSample.all file so the first sample is in slot 501.
+
+Install hacktribe, boot and import edited e2sSample.all.
+
+
+
+
+
