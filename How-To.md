@@ -8,7 +8,7 @@ Clone the repo, including submodules:
     cd hacktribe
 
 
-Download Electribe 2 Sampler firmware version 2.02 and move `SYSTEM.VSB` to `hacktribe` directory
+Download Electribe 2 Sampler firmware version 2.02 and move `SYSTEM.VSB` to `hacktribe` directory.
 
 Apply patch to Electribe Sampler firmware version 2.02 only:
 
