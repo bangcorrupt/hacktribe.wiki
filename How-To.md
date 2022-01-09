@@ -16,6 +16,10 @@ Apply patch to Electribe Sampler firmware version 2.02 only.
 
 ### Patch using script
 
+Install dependencies:
+
+    pip install argparse bsdiff4
+
 Run `e2-firmware-patch.py` script to patch the firmware automatically:
 
     python scripts/e2-firmware-patch.py
