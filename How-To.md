@@ -14,8 +14,7 @@ Apply patch to Electribe Sampler firmware version 2.02 only.
 
 <br/>
 
-### Patch using script
-
+### Patch automatically
 Install dependencies:
 
     pip install argparse bsdiff4
