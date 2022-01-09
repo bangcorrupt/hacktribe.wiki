@@ -10,7 +10,44 @@ Clone the repo, including submodules:
 
 Download Electribe 2 Sampler firmware version 2.02 and move `SYSTEM.VSB` to `hacktribe` directory.
 
-Apply patch to Electribe Sampler firmware version 2.02 only:
+Apply patch to Electribe Sampler firmware version 2.02 only.
+
+<br/>
+
+### Patch using script
+
+Run `e2-firmware-patch.py` script to patch the firmware automatically:
+
+    python scripts/e2-firmware-patch.py
+
+If installing to factory synth (grey or blue), use `-e` flag to also modify file header.
+   
+
+You should see:
+
+    Hacktribe firmware patcher.
+
+    https://github.com/bangcorrupt/hacktribe
+
+    Source file hash                 : 1d0f0689d5a12c8a8bde9f821f2a59adc5f6cd6012ddb201ebb192b72468a646 
+
+    Electribe 2 Sampler firmware version 2.02 found.
+
+    Patching firmware for Electribe 2 Sampler...
+
+    Target file hash                 : 42aca7cd6451e82628f3af7aa3e9361496b658aea6369a26a8d744cbf17bba7e
+    Destination file hash            : 42aca7cd6451e82628f3af7aa3e9361496b658aea6369a26a8d744cbf17bba7e 
+
+    Firmware patched successfully.
+
+    Copy 'hacked-SYSTEM.VSB' to 'SD:/KORG/electribe sampler/System/SYSTEM.VSB' and update firmware.
+
+
+<br/>
+
+### Patch manually
+
+Alternatively, apply the patch manually:
 
     sha256sum -c hash/SYSTEM.VSB.sha
     bspatch SYSTEM.VSB hacked-SYSTEM.VSB patch/hacktribe-2.patch
@@ -28,11 +65,18 @@ Edit header (only if installing on e2 synth):
     
     python scripts/e2-header.py hacked-SYSTEM.VSB
 
-Set custom init pattern (optional):
+
+<br/>
+
+### Set custom init pattern
+Optionally, set custom init pattern:
 
     python scripts/e2s-init-pat.py hacked-SYSTEM.VSB your-init-pattern.e2spat
 
 
+<br/>
+
+### Install patched firmware
 Move `hacked-SYSTEM.VSB` to SD card `System` directory and rename to `SYSTEM.VSB`.
 
 Remove `e2sSample.all` from `Sample` directory, if present.
