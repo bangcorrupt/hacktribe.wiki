@@ -18,6 +18,19 @@ I don't know a lot about Windows. I found [bsdiff for Windows](https://www.pokor
 
 <br/>
 
+#### How to apply the patch for a total noob?
+See [#41](../../discussions/41).
+
+<br/>
+
+
+#### What the hash is a checksum?
+Before patching the firmware, sha256 hash of SYSTEM.VSB should match the hash in hash/SYSTEM.VSB.sha. This proves you have the correct version of the factory firmware.
+
+After patching the firmware, sha256 hash of hacked-SYSTEM.VSB should match the hash in hash/hacked-SYSTEM.VSB.sha. This proves you have the same modified firmware I have tested.
+
+<br/>
+
 #### I think I found a bug.
 
 Post a bug report in the [Issues](../issues) section.
