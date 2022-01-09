@@ -19,7 +19,7 @@ I don't know a lot about Windows. I found [bsdiff for Windows](https://www.pokor
 <br/>
 
 #### How to apply the patch for a total noob?
-See [#41](../../discussions/41).
+See [#41](../discussions/41).
 
 <br/>
 
