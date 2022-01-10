@@ -25,9 +25,9 @@ See [#41](../discussions/41).
 
 
 #### What the hash is a checksum?
-Before patching the firmware, sha256 hash of SYSTEM.VSB should match the hash in hash/SYSTEM.VSB.sha. This proves you have the correct version of the factory firmware.
+Before patching the firmware, sha256 hash of SYSTEM.VSB should match the hash in `hash/SYSTEM.VSB.sha`. This proves you have the correct version of the factory firmware.
 
-After patching the firmware, sha256 hash of hacked-SYSTEM.VSB should match the hash in hash/hacked-SYSTEM.VSB.sha. This proves you have the same modified firmware I have tested.
+After patching the firmware, sha256 hash of hacked-SYSTEM.VSB should match the hash in `hash/hacked-SYSTEM.VSB.sha`. This proves you have the same modified firmware I have tested.
 
 <br/>
 
