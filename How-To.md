@@ -10,7 +10,9 @@ Clone the repo, including submodules:
 
 Download Electribe 2 **Sampler** firmware version 2.02 and move `SYSTEM.VSB` to `hacktribe` directory.
 
-Apply patch to Electribe **Sampler** firmware version 2.02 only.  Once patched, the firmware will run on either device.
+Apply patch to Electribe **Sampler** firmware version 2.02 only.  
+
+Once patched, the firmware will run on either device.
 
 <br/>
 
