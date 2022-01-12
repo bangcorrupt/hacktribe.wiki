@@ -4,7 +4,7 @@ This will always be a hack.  Each new feature is a bug.
 <br/>
 
 #### How do I upgrade hacktribe?
-Apply the latest patch to factory **sampler** firmware 2.02 every time. You can upgrade hacktribe without flashing back to factory firmware.
+Apply the latest patch to factory **sampler** firmware **2.02** every time. You can upgrade hacktribe without flashing back to factory firmware.
 
 <br/>
 
