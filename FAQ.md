@@ -1,3 +1,9 @@
+#### Will hacktribe be updated?
+
+Hacktribe will continue to be updated. Anything labeled enhancement is something I have some idea how to approach. Some of these may turn into features some day.
+
+<br/>
+
 #### When will there be a stable version?
 This will always be a hack.  Each new feature is a bug.  
 
