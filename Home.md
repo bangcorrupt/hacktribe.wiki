@@ -34,9 +34,15 @@ My sincerest gratitude to all who have chosen to do so:
 
 [maks](https://github.com/maks)
 
+[AndrewSosna](https://github.com/AndrewSosna)
+
+[tiberiuichim](https://github.com/tiberiuichim)
+
 [BKLronin](https://github.com/BKLronin)
 
 [ptowns](https://github.com/ptowns)
+
+[richardarnezjames](https://github.com/richardarnezjames)
 
 See [How to support hacktribe](https://github.com/bangcorrupt/hacktribe/discussions/63) for more details.
 
