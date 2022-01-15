@@ -19,7 +19,7 @@ Once patched, the firmware will run on either device.
 ### Patch automatically
 Install dependencies:
 
-    pip install argparse bsdiff4
+    pip install --user setuptools argparse bsdiff4
 
 Run `e2-firmware-patch.py` script to patch the firmware automatically:
 
