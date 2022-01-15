@@ -8,7 +8,7 @@ See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known iss
 
 If you struggle to understand the steps below, try this [interactive tutorial](https://replit.com/@bangcorrupt/hacktribe).
 
-Running this in a browser requires a free account on [replit.com](replit.com)
+Running this in a browser requires a free account on [replit.com](https://replit.com/signup)
 
 For best results, click `Fork repl` (blue box, top right), read `hacktribe-tutorial.sh` and run the commands for yourself.
 
