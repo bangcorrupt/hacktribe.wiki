@@ -66,6 +66,8 @@ Alternatively, apply the patch manually:
 
 [^^ That's really important. ^^](https://github.com/bangcorrupt/hacktribe/discussions/79#discussioncomment-1976207)
 
+[What the hash is a checksum?](https://github.com/bangcorrupt/hacktribe/wiki/FAQ#what-the-hash-is-a-checksum)
+
 You should see:
 
     SYSTEM.VSB: OK
