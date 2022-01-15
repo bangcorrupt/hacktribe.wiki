@@ -62,9 +62,9 @@ Alternatively, apply the patch manually:
     bspatch SYSTEM.VSB hacked-SYSTEM.VSB patch/hacktribe-2.patch
     sha256sum -c hash/hacked-SYSTEM.VSB.sha
 
-**Make sure both checksums match, otherwise you get a brick.**     <-- That's important.
+**Make sure both checksums match, otherwise you get a brick.** [<-- That's important.](https://github.com/bangcorrupt/hacktribe/discussions/66#discussioncomment-1949921)
 
-^^ That's really important. ^^
+[^^ That's really important. ^^](https://github.com/bangcorrupt/hacktribe/discussions/79#discussioncomment-1976207)
 
 You should see:
 
