@@ -16,11 +16,13 @@ App loaded to external RAM at 0xc0000000.
 
 ### Boots to prompt
 
-If it boots up to a prompt asking for update, it's not bricked.
+If it boots up to a prompt asking for update, it's [probably](https://github.com/bangcorrupt/hacktribe/discussions/79#discussioncomment-1976207) not bricked.
 
 Complete **only** [Prepare SD Card](#Prepare-SD-Card) step and reboot.  
 
 Device should flash back to factory firmware.  
+
+If this does not work, complete all steps in [RPi and OpenOCD](#RPi-and-OpenOCD) section.
 
 <br/>
 
