@@ -2,6 +2,20 @@
 
 See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
 
+<br/>
+
+### Interactive tutorial
+
+If you struggle to understand the steps below, try this [interactive tutorial](https://replit.com/@bangcorrupt/hacktribe).
+
+This requires a free account on [replit.com](replit.com)
+
+For best results, click `Fork repl` (blue box, top right), read `hacktribe.sh` and run the commands for yourself.
+
+<br/>
+
+### Prepare Files
+
 Clone the repo, including submodules:
 
     git clone --recursive https://github.com/bangcorrupt/hacktribe.git
