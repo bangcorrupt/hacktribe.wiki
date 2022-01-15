@@ -4,7 +4,7 @@ See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known iss
 
 <br/>
 
-### Interactive tutorial
+### Interactive Tutorial
 
 If you struggle to understand the steps below, try this [interactive tutorial](https://replit.com/@bangcorrupt/hacktribe).
 
