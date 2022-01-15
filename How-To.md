@@ -10,7 +10,7 @@ If you struggle to understand the steps below, try this [interactive tutorial](h
 
 Running this in a browser requires a free account on [replit.com](replit.com)
 
-For best results, click `Fork repl` (blue box, top right), read `hacktribe.sh` and run the commands for yourself.
+For best results, click `Fork repl` (blue box, top right), read `hacktribe-tutorial.sh` and run the commands for yourself.
 
 Alternatively, to run the tutorial on your local machine see [hacktribe-tutorial.sh](https://github.com/bangcorrupt/e2-scripts/blob/master/hacktribe-tutorial.sh)
 
