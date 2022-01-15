@@ -4,15 +4,15 @@ See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known iss
 
 <br/>
 
-### Interactive Tutorial
+### ~Interactive Tutorial~ Broken
 
-If you struggle to understand the steps below, try this [interactive tutorial](https://replit.com/@bangcorrupt/hacktribe).
+If you struggle to understand the steps below, try this ~[interactive tutorial](https://replit.com/@bangcorrupt/hacktribe).~
 
 Running this in a browser requires a free account on [replit.com](https://replit.com/signup)
 
 For best results, click `Fork repl` (blue box, top right), read `hacktribe-tutorial.sh` and run the commands for yourself.
 
-Alternatively, to run the tutorial on your local machine see [hacktribe-tutorial.sh](https://github.com/bangcorrupt/e2-scripts/blob/master/hacktribe-tutorial.sh)
+Alternatively, to run the tutorial on your local machine see ~[hacktribe-tutorial.sh](https://github.com/bangcorrupt/e2-scripts/blob/master/hacktribe-tutorial.sh)~
 
 
 <br/>
