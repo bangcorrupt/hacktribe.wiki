@@ -40,6 +40,8 @@ If the screen does not light up, either SBL is corrupt or there is a hardware is
 
 SBL may be corrupted when writing flash memory using ISP clip and FlashROM.
 
+This can be fixed, you need to [backup the bootloader](https://github.com/bangcorrupt/e2-scripts/blob/master/e2-backup-bootloader.py) from a working hacktribe installation.
+
 
 <br/>
 
