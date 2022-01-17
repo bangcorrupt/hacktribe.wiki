@@ -1,6 +1,6 @@
 #### Can I buy hacktribe?
 
-The patch will always be free (as in beer) and I can't sell pre-patched firmware due to copyright.  If you want to support the project financially you are very welcome to [become a sponsor](https://github.com/sponsors/bangcorrupt), see [How to support hacktribe](https://github.com/bangcorrupt/hacktribe/discussions/63) for more details. 
+The patch will always be free (as in beer) and I can't distribute pre-patched firmware due to copyright.  If you want to support the project financially you are very welcome to [become a sponsor](https://github.com/sponsors/bangcorrupt), see [How to support hacktribe](https://github.com/bangcorrupt/hacktribe/discussions/63) for more details. 
 
 <br/>
 
