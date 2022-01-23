@@ -43,7 +43,7 @@ After patching the firmware, sha256 hash of hacked-SYSTEM.VSB should match the h
 
 <br/>
 
-#### I can't import my Samples
+#### I can't import my Samples.
 
 Edit the `e2sSample.all` file so the first sample is in slot 501.
 
