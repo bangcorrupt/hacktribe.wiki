@@ -43,6 +43,16 @@ After patching the firmware, sha256 hash of hacked-SYSTEM.VSB should match the h
 
 <br/>
 
+#### I can't import my Samples
+
+Edit the `e2sSample.all` file so the first sample is in slot 501.
+
+Put the file at path `KORG/electribe sampler/Sample/e2sSample.all`.
+
+[How to edit e2sSample.all](https://github.com/bangcorrupt/hacktribe/discussions/73#discussioncomment-1961200)
+
+<br/>
+
 #### I think I found a bug.
 
 Post a bug report in the [Issues](../issues) section.
