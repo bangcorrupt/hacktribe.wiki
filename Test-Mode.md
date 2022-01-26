@@ -40,9 +40,9 @@ Pattern Set + 4
 
 <br/>
 
-#### SHIP
+#### EXT
 
-Pattern Set + 2
+MFX Send + 1
 
 <br/>
 
