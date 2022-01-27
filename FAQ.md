@@ -43,6 +43,12 @@ After patching the firmware, sha256 hash of hacked-SYSTEM.VSB should match the h
 
 <br/>
 
+#### Where are the factory samples?
+
+See [Factory Samples](https://github.com/bangcorrupt/hacktribe/wiki/How-To#factory-samples) and [#77](https://github.com/bangcorrupt/hacktribe/discussions/77).
+
+<br/>
+
 #### I can't import my Samples.
 
 Edit the `e2sSample.all` file so the first sample is in slot 501.
