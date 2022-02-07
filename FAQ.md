@@ -20,6 +20,16 @@ Apply the latest patch to factory **sampler** firmware **2.02** every time. You 
 
 <br/>
 
+#### How can I restore the factory firmware?
+
+For sampler, just install the factory firmware.  
+
+For synth, edit the header of factory `SYSTEM.VSB` to look like sampler firmware, then install.
+
+See [#70](../discussions/70).
+
+<br/>
+
 #### Can you add X feature?
 Probably not, but I might try. Small changes to existing features are much easier than big changes and new features.
 
