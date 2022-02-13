@@ -11,11 +11,13 @@ Hacktribe will continue to be updated. Anything labeled enhancement is something
 <br/>
 
 #### When will there be a stable version?
+
 This will always be a hack.  Each new feature is a bug.  
 
 <br/>
 
 #### How do I upgrade hacktribe?
+
 Apply the latest patch to factory **sampler** firmware **2.02** every time. You can upgrade hacktribe without flashing back to factory firmware.
 
 <br/>
@@ -31,22 +33,32 @@ See [#70](../discussions/70).
 <br/>
 
 #### Can you add X feature?
+
 Probably not, but I might try. Small changes to existing features are much easier than big changes and new features.
 
 <br/>
 
+#### 8 Bar Patterns?
+
+I haven't looked at longer patterns yet. It might be as simple as increasing the iterator and giving it more data to read, but I doubt it.
+
+<br/>
+
 #### How can I patch the firmware from a Windows OS?
+
 I don't know a lot about Windows. I found [bsdiff for Windows](https://www.pokorra.de/coding/bsdiff.html) which appears to provide bsdiff and bspatch executables.  I haven't tried these.
 
 <br/>
 
 #### How to apply the patch for a total noob?
+
 See [#41](../discussions/41).
 
 <br/>
 
 
 #### What the hash is a checksum?
+
 Before patching the firmware, sha256 hash of SYSTEM.VSB should match the hash in `hash/SYSTEM.VSB.sha`. This proves you have the correct version of the factory firmware.
 
 After patching the firmware, sha256 hash of hacked-SYSTEM.VSB should match the hash in `hash/hacked-SYSTEM.VSB.sha`. This proves you have the same modified firmware I have tested.
