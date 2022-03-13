@@ -1,12 +1,24 @@
 ## Intro
 
-Built in firmware update function writes app (SYSTEM.VSB[0x100:]) to flash.
+Built in firmware update function writes app to flash.
 
 SYSTEM.VSB has 0x100 byte header, remaining 0x200000 is the application.
 
-Secondary Bootloader (SBL) loaded to on-chip RAM at 0x80000000.
+ROM Bootloader loads Secondary Bootloader (SBL) into On-Chip RAM at 0x80000000.
 
-App loaded to external RAM at 0xc0000000.
+Secondary Bootloader loads app into external RAM at 0xc0000000.
+
+<br/>
+
+Commands marked '$' should be executed in a bash shell.
+
+    $ this_is_a_bash_command
+
+Commands marked '>' should be executed in the openocd shell.
+
+    > this_is_an_openocd_command
+
+Depending on your system configuration, `openocd` command may require `sudo` privileges.
 
 <br/>
 
@@ -82,33 +94,80 @@ _(Ensure SYSTEM.VSB is correct firmware for device as it was from the factory)._
 		
 <br/>
 
-### Halt Processor
+### Get Firmware Binary
 
-Halt processor in bootloader (0x80nnnnnn), before hand off to app (0xc0000000).
+Remove the header from the firmware update file, leaving only the binary which is loaded into RAM:
 
-I haven't figured out resetting the CPU via JTAG.  Halt in the bootloader before handing off to the app by pressing the power button at the same time as (or very slightly after) executing the openocd command.  Processor will halt when openocd connects.
+    $ dd if=SYSTEM.VSB of=SYSTEM.bin bs=256 skip=1
 		
-Output from openocd command will show the address halted at.  
+<br/>
 
-* If it begins with 0x8 we're in on-chip RAM in the bootloader (good).
 
-* If it begins with 0xc we're in external RAM in the app (try again).
+### Get Secondary Bootloader (SBL)
+
+First we need the Secondary Bootlader, which sets up the hardware then loads the app from flash memory into external RAM.
+
+Power up bricked electribe and it will crash.
+
+If it was bricked by a corrupt firmware update, it has crashed in the app and the bootloader is fine.
+
+Attach openocd and connect to the telnet server:
+
+    $ openocd -f path/to/openocd.cfg
+
+    $ telnet localhost 4444
+
+Halt the processor and dump the bootloader from On Chip RAM at 0x80000000:
+
+    > halt
+    > dump_image SBL.bin 0x80000000 0x5e40
+
+With openocd still attached, power off bricked electribe and power it back on. 
+
+Then stop openocd with Ctl+C and run it again.  
+
+This time the electribe should be waiting in the ROM bootloader (RBL) in ARM RAM somewhere around 0xfffd5990-0xfffd599c.
 
 <br/>
 
-### Connect to server
+### Load and Execute SBL
 
-Connect to the telnet server provided by OpenOCD.
+Halt the processor in the ROM Bootloader and load the Secondary Bootloader into On Chip RAM at 0x80000000:
 
-Set a breakpoint at 0xc0000000 and continue.
-	
-At breakpoint, load bytes from SYSTEM.VSB[0x100:] to 0xc0000000, then continue.
+    > halt
+    > load_image SBL.bin 0x80000000
+
+Set the Program Counter register to the start of the Secondary Bootloader:
+
+    > reg pc 0x80000000
+
+Set a breakpoint at start of app in external RAM at 0xc0000000:
+
+    > bp 0xc0000000 4
+    
+Resume the processor and wait for it to hit the breakpoint:
+
+    > resume
+
+<br/>
+
+### Load and Execute App
+
+When the SBL hands off to the app at 0xc0000000, the corrupt firmware has been loaded from the flash into external RAM but has not begun to execute.
+
+We overwrite the corrupt firmware with the factory firmware before continuing from the breakpoint:
+
+    > load_image SYSTEM.bin 0xc0000000
+
+Resume the processor and the factory firmware should boot correctly:
+
+    > resume
 
 <br/>
 
 ### Write Firmware	
 
-Once booted, use built in firmware update function to write firmware to flash.
+Once booted, use built in firmware update function to write firmware to flash before powering off.  
 
 <br/>
 
