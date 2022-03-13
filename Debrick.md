@@ -77,6 +77,21 @@ Install OpenOCD and connect RPi GPIO to e2 CPU JTAG  Header (J9).
 
 <br/>
 
+In `openocd.cfg`, the comment at line 20 `# Header pin numbers: 23 22 19 21` shows the physical location of the [pins on the header](https://pinout.xyz/), the command at line 21 `bcm2835gpio_jtag_nums 11 25 10 9` uses the pin numbers as the CPU sees them.  
+
+Using pin numbers by physical location:
+
+    E2.J9 <-> RPI.GPIO
+
+    GND <---> 20 (or any other ground pin)
+    TMS <---> 22
+    TCK <---> 23
+    TRS <---> 26
+    TDI <---> 19
+    TDO <---> 21
+
+<br/>
+
 ### Prepare SD Card
 
 Prepare SD card with SYSTEM.VSB at correct path for device.
@@ -124,7 +139,7 @@ Halt the processor and dump the bootloader from On Chip RAM at 0x80000000:
 
 With openocd still attached, power off bricked electribe and power it back on. 
 
-Then stop openocd with Ctl+C and run it again.  
+Then stop openocd with `Ctl`+`C` and run it again.  
 
 This time the electribe should be waiting in the ROM bootloader (RBL) in ARM RAM somewhere around 0xfffd5990-0xfffd599c.
 
