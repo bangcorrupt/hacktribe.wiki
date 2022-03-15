@@ -18,7 +18,7 @@ This will always be a hack.  Each new feature is a bug.
 
 #### How do I upgrade hacktribe?
 
-Apply the latest patch to factory **sampler** firmware **2.02** every time. You can upgrade hacktribe without flashing back to factory firmware.
+Apply the latest patch to factory **sampler** firmware **2.02** every time. You can upgrade hacktribe without flashing back to factory firmware.  Firmware update file must be at path `KORG/hacktribe/System/SYSTEM.VSB`.  
 
 <br/>
 
@@ -27,6 +27,8 @@ Apply the latest patch to factory **sampler** firmware **2.02** every time. You 
 For sampler, just install the factory firmware.  
 
 For synth, edit the header of factory `SYSTEM.VSB` to look like sampler firmware, then install.
+
+Firmware update file must be at path `KORG/hacktribe/System/SYSTEM.VSB`.  
 
 See [#70](../discussions/70).
 
@@ -75,7 +77,7 @@ See [Factory Samples](https://github.com/bangcorrupt/hacktribe/wiki/How-To#facto
 
 Edit the `e2sSample.all` file so the first sample is in slot 501.
 
-Put the file at path `KORG/electribe sampler/Sample/e2sSample.all`.
+Put the file at path `KORG/hacktribe/Sample/e2sSample.all`.
 
 [How to edit e2sSample.all](https://github.com/bangcorrupt/hacktribe/discussions/73#discussioncomment-1961200)
 
