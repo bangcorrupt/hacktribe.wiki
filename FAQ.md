@@ -71,13 +71,21 @@ See [Factory Samples](https://github.com/bangcorrupt/hacktribe/wiki/How-To#facto
 
 <br/>
 
-#### I can't import my Samples.
+#### I can't import my samples.
 
 Edit the `e2sSample.all` file so the first sample is in slot 501.
 
 Put the file at path `KORG/electribe sampler/Sample/e2sSample.all`.
 
 [How to edit e2sSample.all](https://github.com/bangcorrupt/hacktribe/discussions/73#discussioncomment-1961200)
+
+<br/>
+
+#### I can't export my samples.
+
+Hacktribe will try to create files under the `KORG/hacktribe` directory.  
+
+If this directory does not exist, many file operations will fail.
 
 <br/>
 
