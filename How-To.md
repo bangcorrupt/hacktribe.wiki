@@ -96,7 +96,7 @@ Remove `e2sSample.all` from `Sample` directory, if present.
 
 Follow the usual firmware update procedure and reboot.
 
-Create the directory `KORG/hacktribe` on the SD card.
+Create the directory `KORG/hacktribe/Sample` on the SD card.
 
 Export all samples and reboot again.
 
