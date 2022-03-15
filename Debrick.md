@@ -52,7 +52,7 @@ If the screen does not light up, either SBL is corrupt or there is a hardware is
 
 SBL may be corrupted when writing flash memory using ISP clip and FlashROM.
 
-This can be fixed, you need to [backup the bootloader](https://github.com/bangcorrupt/e2-scripts/blob/main/e2-backup-bootloader.py) from a working hacktribe installation.
+This can be fixed, you need to [backup the bootloader](https://github.com/bangcorrupt/hacktribe/blob/main/scripts/e2-backup-bootloader.py) from a working hacktribe installation.
 
 
 <br/>
@@ -73,7 +73,7 @@ Install OpenOCD and connect RPi GPIO to e2 CPU JTAG  Header (J9).
 * https://4.bp.blogspot.com/-kc4eZ1IID-k/VcfOYaU08aI/AAAAAAAAAqk/2kCErwdJcXc/s1600/IMG_9288.JPG
 		
 **Config files:**
-* https://github.com/bangcorrupt/hacktribe/tree/master/openocd
+* https://github.com/bangcorrupt/hacktribe/tree/main/openocd
 
 <br/>
 
