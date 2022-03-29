@@ -1,4 +1,4 @@
-### Oscillators
+## Oscillators
 
 - SAW
 - PULSE
