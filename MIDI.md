@@ -99,9 +99,9 @@ CC messages are only sent when the value changes.  Once a pad mode and control p
 
 
     Controls [Cat:Idx]:
-                            MSB     LSB     DataMSB     DataLSB
+                            LSB     DataMSB DataLSB
         Transport + nav:
-            Rec             PadMode 0x00    0x00|0x7f   Not sent    # Data Entry
+            Rec             PadMode 0x00    0x00|0x7f   # Data Entry
             Stop            PadMode 0x01
             Play/Pause      PadMode 0x02
             Tap             PadMode 0x03
@@ -146,7 +146,7 @@ CC messages are only sent when the value changes.  Once a pad mode and control p
 
 
         Encoders:
-            Main Enc        PadMode 0x40     Ignore   Not sent      # Data Inc / Data Dec
+            Main Enc        PadMode 0x40     Ignore   # Data Inc / Data Dec
             Osc             PadMode 0x41
             Filter          PadMode 0x42
             Modulation      PadMode 0x43
