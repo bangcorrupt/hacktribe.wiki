@@ -1,8 +1,13 @@
+Note: Excessive MIDI data can cause performance issues.
+
+<br/>
+
 ## NRPN
 
 Control mapping may change without notice, but the general schema should remain similar.
 
 NRPN MSB is used for category (panel control, groove edit, fx edit, etc...).
+
 
 <br/>
 
