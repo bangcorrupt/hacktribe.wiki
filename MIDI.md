@@ -52,7 +52,7 @@ CC messages are only sent when the value changes.  Once a pad mode and control p
     |--------------------------|
     | Status | CC-Num | Value  |
     |--------|--------|--------|
-    | 0xB4   | 0x06   | 0x00   |
+    | 0xB4   | 0x26   | 0x00   |
 
  
 <br/>
