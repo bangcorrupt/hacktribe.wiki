@@ -1,47 +1,73 @@
-### NRPN
+## NRPN
 
 Control mapping may change without notice, but the general schema should remain similar.
 
-All controls send Pad Mode as NRPN MSB (CC 0x63).
+NRPN MSB is used for category (panel control, groove edit, fx edit, etc...).
 
-NRPN LSB (CC 0x62) is split into nybbles, control category and control index [Cat:Idx].
+<br/>
 
-Buttons send Data Entry (CC 0x06) with state of the button (0x00 or 0x7f).
+**For panel controls:**
 
-Encoders send Data Increment (CC 0x60) or Data Decrement (CC 0x61).  Value is always 0x01 and can be ignored.
+All controls send Pad Mode as NRPN LSB (CC 0x62).
 
-CC messages are only sent when the value changes.  
-Once a pad mode and control parameter are selected using MSB and LSB, 
-successive changes to that control will only send Data Entry message (CC 0x06).
+DATA-MSB (CC 0x06) is split into nybbles, control category and control index [Cat:Idx].
 
-Example
+Buttons send DATA-LSB (CC 0x26) with state of the button (0x00 or 0x7f).
 
-    Button push:
-        Channel 4:
-            Keyboard Mode:
-                Shift Button:
-                    PadMode = 0x05
-                    Control = 0x0a
+Encoders send DATA-INC (CC 0x60) or DATA-DEC (CC 0x61).  Value is always 0x01 and can be ignored.
+
+CC messages are only sent when the value changes.  Once a pad mode and control parameter are selected using NRPN-MSB, NRPN-LSB and DATA-MSB, successive changes to that control will only send DATA-LSB (CC 0x26).
+
+<br/>
+
+**Example**
+
+    Panel control:
+        Button push:
+            Channel 4:
+                Keyboard Mode:
+                    Shift Button:
+                        PadMode = 0x05
+                        Control = 0x0a
+
         
         When button is pressed:
         
-            | NRPN-MSB                  | NRPN-LSB                   | Data-Entry               |
-            |---------------------------|----------------------------|--------------------------|
-            | Status | CC-Num | PadMode |  Status | CC-Num | Control | Status | CC-Num | Value  |
-            |--------|--------|---------|---------|--------|---------|--------|--------|--------|
-            | 0xB4   | 0x63   | 0x05    |  0xB4   | 0x62   | 0x0a    | 0xB4   | 0x06   | 0x7f   |
+            | NRPN-MSB                  | NRPN-LSB                  | DATA-MSB                   | Data-LSB                 |
+            |---------------------------|---------------------------|----------------------------|--------------------------|
+            | Status | CC-Num | NRPNCat | Status | CC-Num | PadMode |  Status | CC-Num | Control | Status | CC-Num | Value  |
+            |--------|--------|---------|--------|--------|---------|---------|--------|---------|--------|--------|--------|
+            | 0xB4   | 0x63   | 0x00    | 0xB4   | 0x62   | 0x05    |  0xB4   | 0x06   | 0x0a    | 0xB4   | 0x26   | 0x7f   |
 
 
         When button is released (assuming no other controls changed):
         
-            | Data-Entry               |
+            | Data-LSB                 |
             |--------------------------|
             | Status | CC-Num | Value  |
             |--------|--------|--------|
             | 0xB4   | 0x06   | 0x00   |
-            
 
 
+### CC Values
+
+#### NRPN Categories
+
+    Transmit / Receive
+
+    Panel Control       0x00
+    FX Edit             0x01
+
+<br/>
+
+#### Panel Control
+
+    Transmit
+
+    NRPN-MSB    0x00
+    NRPN-LSB    Pad Mode
+    DATA-MSB    Control [Category:Index]
+    DATA-LSB    Value
 
     PadModes:
         Part Mute           0x00
@@ -117,3 +143,14 @@ Example
             Filter          PadMode 0x42
             Modulation      PadMode 0x43
             IFX             PadMode 0x44
+
+<br/>    
+    
+#### FX Edit
+
+    Receive
+
+    NRPN-MSB    0x01
+    NRPN-LSB    FX Slot (0x00-0x20, 2 per part, one for MFX)
+    DATA-MSB    Parameter Index
+    DATA-LSB    Value
