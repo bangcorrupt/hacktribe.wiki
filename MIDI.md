@@ -35,7 +35,7 @@ CC messages are only sent when the value changes.  Once a pad mode and control p
                         PadMode = 0x05
                         Control = 0x0a
 
-When button is pressed:
+    When button is pressed:
 
     | NRPN-MSB                  | NRPN-LSB                  | DATA-MSB                   | Data-LSB                 |
     |---------------------------|---------------------------|----------------------------|--------------------------|
@@ -44,7 +44,7 @@ When button is pressed:
     | 0xB4   | 0x63   | 0x00    | 0xB4   | 0x62   | 0x05    |  0xB4   | 0x06   | 0x0a    | 0xB4   | 0x26   | 0x7f   |
 
 
-When button is released (assuming no other controls changed):
+    When button is released (assuming no other controls changed):
 
     | Data-LSB                 |
     |--------------------------|
