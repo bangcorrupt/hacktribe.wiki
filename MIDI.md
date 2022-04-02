@@ -1,6 +1,3 @@
-Note: Excessive MIDI data can cause performance issues.
-
-<br/>
 
 ## NRPN
 
