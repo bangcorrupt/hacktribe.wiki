@@ -20,7 +20,19 @@ Once patched, the firmware will run on either device.
 
 <br/>
 
-### Patch automatically
+### Patch with a GUI
+
+Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe/tree/main/app).
+
+Follow the instructions in the app, pay attention to the log output in the text box.
+
+An [executable](https://github.com/bangcorrupt/hacktribe/tree/dev/app/hacktribe-gui.exe)  is available for Windows.
+
+<br/>
+
+
+### Patch with a script
+
 Install dependencies:
 
     pip install argparse bsdiff4
