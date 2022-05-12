@@ -23,6 +23,15 @@
 
 ## Demo Videos
 
+Made a demo video for hacktribe? Post a link in the [Discussions](https://github.com/bangcorrupt/hacktribe/discussions) forum.
+
+<br/>
+
+#### Hacktribe Tutorial - How to install Hacktribe
+
+[![Hacktribe Tutorial - How to install Hacktribe for your E2S and go back to the original firmware](https://img.youtube.com/vi/Ep0c7jM9d3M/0.jpg)](https://www.youtube.com/watch?v=Ep0c7jM9d3M)
+
+
 #### Electribe 2 OS mod "Hacktribe" FW 2.02
 
 [![Electribe 2 OS mod "Hacktribe" FW 2.02](https://img.youtube.com/vi/n0wXUqgfa9Q/0.jpg)](https://www.youtube.com/watch?v=n0wXUqgfa9Q)
