@@ -48,17 +48,18 @@ I haven't looked at longer patterns yet. It might be as simple as increasing the
 
 <br/>
 
-#### How can I patch the firmware from a Windows OS?
-
-I don't know a lot about Windows. I found [bsdiff for Windows](https://www.pokorra.de/coding/bsdiff.html) which appears to provide bsdiff and bspatch executables.  I haven't tried these.
-
-<br/>
-
 #### How to apply the patch for a total noob?
 
 See [#41](../discussions/41).
 
 Also, [this comment](https://github.com/bangcorrupt/hacktribe/discussions/184#discussioncomment-3155775).
+
+<br/>
+
+#### How can I patch the firmware from a Windows OS?
+
+I don't know a lot about Windows. I found [bsdiff for Windows](https://www.pokorra.de/coding/bsdiff.html) which appears to provide bsdiff and bspatch executables.  I haven't tried these.
+
 
 <br/>
 
