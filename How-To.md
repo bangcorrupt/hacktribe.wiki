@@ -28,7 +28,9 @@ Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe/tree/main/ap
 
 Follow the instructions in the app, pay attention to the log output in the text box.
 
-An [executable](https://github.com/bangcorrupt/hacktribe/blob/main/app/hacktribe-gui.exe)  is available for Windows.
+Note, installation may fail on Windows.  
+
+In that case, run the [executable](https://github.com/bangcorrupt/hacktribe/blob/main/app/hacktribe-gui.exe) found in the repo at `hacktribe/app/hacktribe-gui.exe`.
 
 <br/>
 
