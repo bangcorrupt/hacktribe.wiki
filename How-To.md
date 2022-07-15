@@ -22,6 +22,8 @@ Once patched, the firmware will run on either device.
 
 ### Patch with a GUI
 
+Complete 'Prepare Files' step above.
+
 Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe/tree/main/app).
 
 Follow the instructions in the app, pay attention to the log output in the text box.
@@ -32,6 +34,8 @@ An [executable](https://github.com/bangcorrupt/hacktribe/blob/main/app/hacktribe
 
 
 ### Patch with a script
+
+Complete 'Prepare Files' step above.
 
 Install dependencies:
 
@@ -94,6 +98,7 @@ Edit header (only if installing on e2 synth):
 <br/>
 
 ### Set custom init pattern
+
 Optionally, set custom init pattern:
 
     python scripts/e2s-init-pat.py hacked-SYSTEM.VSB your-init-pattern.e2spat
@@ -115,8 +120,8 @@ Export all samples and reboot again.
 Edit any existing e2sSample.all files to start at slot >=501 to prevent memory errors.
 
 
-
 <br/>
+
 
 ## Factory Samples
 
