@@ -22,7 +22,7 @@ Once patched, the firmware will run on either device.
 
 ### Patch with a GUI
 
-Complete 'Prepare Files' step above.
+Complete [Prepare Files](#prepare-files) step above.
 
 Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe/tree/main/app).
 
@@ -35,7 +35,7 @@ An [executable](https://github.com/bangcorrupt/hacktribe/blob/main/app/hacktribe
 
 ### Patch with a script
 
-Complete 'Prepare Files' step above.
+Complete [Prepare Files](#prepare-files) step above.
 
 Install dependencies:
 
