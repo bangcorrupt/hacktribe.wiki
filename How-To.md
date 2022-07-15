@@ -2,6 +2,8 @@
 
 See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
 
+If these instructions don't make sense, see [FAQ](https://github.com/bangcorrupt/hacktribe/wiki/FAQ#how-to-apply-the-patch-for-a-total-noob).
+
 <br/>
 
 ### Prepare Files
