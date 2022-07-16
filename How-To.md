@@ -2,7 +2,7 @@
 
 See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
 
-If these instructions don't make sense, See [#41](../discussions/41).
+If these instructions don't make sense, see [#41](../discussions/41).
 <br/>
 
 ### Prepare Files
