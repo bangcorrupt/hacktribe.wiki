@@ -2,8 +2,7 @@
 
 See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
 
-If these instructions don't make sense, See [#41](../discussions/41) and [this comment](https://github.com/bangcorrupt/hacktribe/discussions/184#discussioncomment-3155775).
-
+If these instructions don't make sense, See [#41](../discussions/41).
 <br/>
 
 ### Prepare Files
