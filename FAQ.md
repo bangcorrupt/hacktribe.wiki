@@ -59,9 +59,6 @@ I don't know a lot about Windows. I found [bsdiff for Windows](https://www.pokor
 
 See [#41](../discussions/41).
 
-Also, [this comment](https://github.com/bangcorrupt/hacktribe/discussions/184#discussioncomment-3155775).
-
-
 <br/>
 
 
