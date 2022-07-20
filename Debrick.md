@@ -97,6 +97,8 @@ Using pin numbers by physical location:
 Prepare SD card with SYSTEM.VSB at correct path for device.
 
 _(Ensure SYSTEM.VSB is correct firmware for device as it was from the factory)._
+
+_(SYSTEM.VSB file header may need modifying to match currently installed firmware)._
 	
 **Factory Synth (e2, grey or blue):**
 
