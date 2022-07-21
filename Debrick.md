@@ -46,13 +46,37 @@ Complete all steps in [RPi and OpenOCD](#RPi-and-OpenOCD) section.
 
 <br/>
 
+### Displays "Update: 00/12"
+
+When the CPU firmware boots, it queries the version of the MCU firmware.  
+
+If it does not receive the answer it is expecting, the CPU initiates an MCU firmware update.  
+
+If it is not getting past '00/12' it is likely the CPU can't communicate with the MCU.  
+
+The most likely culprit is the ribbon cable connecting the motherboard to the panel board, try re-seating or replacing it.  
+
+If that doesn't work, you can check if the MCU on the panel board is running by attaching a logic analyser to the serial port.
+
+J3 shown bottom centre in [this photo](https://1.bp.blogspot.com/-4ZRj5FRodss/VcfOcHV2VoI/AAAAAAAAAr4/P0Ma_-C6KSA/s1600/IMG_9300.JPG).
+
+<br/>
+
 ### No visible response
 
 If the screen does not light up, either SBL is corrupt or there is a hardware issue.
 
+Check the power supply and try re-seating the ribbon cables for the screen and motherboard.
+
 SBL may be corrupted when writing flash memory using ISP clip and FlashROM.
 
-This can be fixed, you need to [backup the bootloader](https://github.com/bangcorrupt/hacktribe/blob/main/scripts/e2-backup-bootloader.py) from a working hacktribe installation.
+If the issue is a corrupt SBL, we need to dump the bootloader from the RAM of a working electribe.
+
+Either run [this script](https://github.com/bangcorrupt/hacktribe/blob/main/scripts/e2-backup-bootloader.py) against a working hacktribe installation, or use OpenOCD to dump the On-Chip RAM of any working electribe 2.  
+
+See [Get Secondary Bootloader](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#get-secondary-bootloader-sbl) step below.
+
+Once you have a bootloader backup, follow the steps in [RPi and OpenOCD](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-openocd).
 
 
 <br/>
