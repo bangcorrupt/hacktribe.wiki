@@ -68,15 +68,31 @@ If the screen does not light up, either SBL is corrupt or there is a hardware is
 
 Check the power supply and try re-seating the ribbon cables for the screen and motherboard.
 
-SBL may be corrupted when writing flash memory using ISP clip and FlashROM.
+We can check for processor activity by reading from the serial port (J3 shown bottom centre in [this photo](https://1.bp.blogspot.com/-4ZRj5FRodss/VcfOcHV2VoI/AAAAAAAAAr4/P0Ma_-C6KSA/s1600/IMG_9300.JPG)), 
 
-If the issue is a corrupt SBL, we need to dump the bootloader from the RAM of a working electribe.
+or attaching a debugger to the CPU JTAG port (J9 on the left in [this photo](https://4.bp.blogspot.com/-kc4eZ1IID-k/VcfOYaU08aI/AAAAAAAAAqk/2kCErwdJcXc/s1600/IMG_9288.JPG)).
+
+If SBL is corrupt, execution will crash somewhere in on-chip RAM (0x800nnnnn) or ARM RAM (0xffffnnnn).
+
+_(It is probably easier to read the full flash contents from a working electribe and write it to the bricked electribe._
+
+_See [RPi and FlashROM](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-flashrom) below)._
+
+To fix a corrupt SBL, we need to dump the bootloader from the RAM of a working electribe.
 
 Either run [this script](https://github.com/bangcorrupt/hacktribe/blob/main/scripts/e2-backup-bootloader.py) against a working hacktribe installation, or use OpenOCD to dump the On-Chip RAM of any working electribe 2.  
 
 See [Get Secondary Bootloader](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#get-secondary-bootloader-sbl) step below.
 
-Once you have a bootloader backup, follow the steps in [RPi and OpenOCD](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-openocd).
+We also need BOOT.VSB, a backup of the SBL Application Image Script (AIS) from flash memory with a file header added (not documented yet).
+
+Once you have a bootloader backup, follow the steps in [RPi and OpenOCD](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-openocd), stop before [Write Firmware](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#write-firmware) step.
+
+Once the app has booted, first run the built in update function with BOOT.VSB to write the AIS to flash.
+
+Then follow [RPi and OpenOCD](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-openocd), using SYSTEM.VSB to write the app to flash.
+
+
 
 
 <br/>
