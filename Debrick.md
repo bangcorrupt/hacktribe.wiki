@@ -1,12 +1,22 @@
 ## Intro
 
-Built in firmware update function writes app to flash.
+Built in firmware update function writes data to flash.
 
 SYSTEM.VSB has 0x100 byte header, remaining 0x200000 is the application.
 
-ROM Bootloader loads Secondary Bootloader (SBL) into On-Chip RAM at 0x80000000.
+ROM Bootloader (RBL) loads Secondary Bootloader (SBL) from Application Image Script (AIS) into On-Chip RAM at 0x80000000.
 
-Secondary Bootloader loads app into external RAM at 0xc0000000.
+SBL loads app into external RAM at 0xc0000000.
+
+<br/>
+
+Most of this guide assumes you are using a debugger and don't have a working electribe available.
+
+See [RPi and OpenOCD](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-openocd) below.
+
+_It may be easier to read the full flash contents from a working electribe and write it to the bricked electribe._
+
+_See [RPi and FlashROM](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-flashrom) below._
 
 <br/>
 
@@ -74,17 +84,13 @@ or attaching a debugger to the CPU JTAG port (J9 on the left in [this photo](htt
 
 If SBL is corrupt, execution will crash somewhere in On-Chip RAM (0x800nnnnn) or ARM RAM (0xffffnnnn).
 
-_(It is probably easier to read the full flash contents from a working electribe and write it to the bricked electribe._
-
-_See [RPi and FlashROM](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-flashrom) below)._
-
 To fix a corrupt SBL, we need to dump the bootloader from the RAM of a working electribe.
 
 Either run [this script](https://github.com/bangcorrupt/hacktribe/blob/main/scripts/e2-backup-bootloader.py) against a working hacktribe installation, or use OpenOCD to dump the On-Chip RAM of any working electribe 2.  
 
 See [Get Secondary Bootloader](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#get-secondary-bootloader-sbl) step below.
 
-We also need BOOT.VSB, a backup of the SBL Application Image Script (AIS) from flash memory with a file header added (not documented yet).
+We also need BOOT.VSB, a backup of the AIS from flash memory with a file header added (not documented yet).
 
 Once you have a bootloader backup, follow the steps in [RPi and OpenOCD](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-openocd), stop before [Write Firmware](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#write-firmware) step.
 
