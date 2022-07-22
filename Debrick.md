@@ -72,7 +72,7 @@ We can check for processor activity by reading from the serial port (J3 shown bo
 
 or attaching a debugger to the CPU JTAG port (J9 on the left in [this photo](https://4.bp.blogspot.com/-kc4eZ1IID-k/VcfOYaU08aI/AAAAAAAAAqk/2kCErwdJcXc/s1600/IMG_9288.JPG)).
 
-If SBL is corrupt, execution will crash somewhere in on-chip RAM (0x800nnnnn) or ARM RAM (0xffffnnnn).
+If SBL is corrupt, execution will crash somewhere in On-Chip RAM (0x800nnnnn) or ARM RAM (0xffffnnnn).
 
 _(It is probably easier to read the full flash contents from a working electribe and write it to the bricked electribe._
 
