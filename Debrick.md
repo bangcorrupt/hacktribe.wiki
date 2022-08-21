@@ -172,7 +172,7 @@ First we need the Secondary Bootlader, which sets up the hardware then loads the
 
 Power up bricked electribe and it will crash.
 
-If it was bricked by a corrupt firmware update, it has crashed in the app and the bootloader is fine.
+If it was bricked by a corrupt firmware update, it has crashed in the app (at 0xc0nnnnnn) and the bootloader is fine.
 
 Attach openocd and connect to the telnet server:
 
