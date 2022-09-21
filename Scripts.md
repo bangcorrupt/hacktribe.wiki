@@ -147,3 +147,28 @@ Insert custom init pattern in electribe 2 sampler firmware version 2.02
 ### e2_syx_codec.py
 
 Encode/Decode bytes to and from electribe SysEx format
+
+<br/>
+
+### e2_groove_template.py
+
+Read, modify and write groove templates in RAM using MIDI.
+
+<br/>
+
+### e2-backup-bootloader.py
+
+Read the Secondary Bootloader (SBL) from On-Chip RAM using MIDI.
+
+This is not the Application Image Script (AIS) stored in the flash.
+
+Do not write this data to flash memory.
+
+<br/>
+
+### hacktribe-tutorial.sh
+
+Apply the hacktribe patch using bash and python.
+
+Includes comments explaining each step.
+
