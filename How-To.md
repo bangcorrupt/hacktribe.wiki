@@ -31,7 +31,7 @@ Follow the instructions in the app, pay attention to the log output in the text 
 
 Installation may fail on Windows.  
 
-In that case, run the [executable](https://github.com/bangcorrupt/hacktribe/blob/main/app/hacktribe-gui.exe) found in the repo at `hacktribe/app/hacktribe-gui.exe`.
+In that case, run the [executable](https://github.com/bangcorrupt/hacktribe-editor/blob/main/hacktribe-gui.exe) found in the repo at `hacktribe-editor/hacktribe-gui.exe`.
 
 <br/>
 
