@@ -25,7 +25,7 @@ Once patched, the firmware will run on either device.
 
 Complete [Prepare Files](#prepare-files) step above.
 
-Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe/tree/main/app).
+Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe-editor).
 
 Follow the instructions in the app, pay attention to the log output in the text box.
 
