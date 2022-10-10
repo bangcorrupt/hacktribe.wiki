@@ -51,3 +51,8 @@ Made a demo video for hacktribe? Post a link in the [Discussions](https://github
 <br/>
 
 
+#### Drum and Bass Mixtape
+
+[![Drum and Bass Mixtape with Korg Electribe 2S / Hacktribe and Korg Kaossilator](https://img.youtube.com/vi/2s_wnPKK-mQ/0.jpg)](https://www.youtube.com/watch?v=2s_wnPKK-mQ)
+
+<br/>
