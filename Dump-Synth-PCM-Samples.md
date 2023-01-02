@@ -1,4 +1,8 @@
-Checkout `synth-pcm-dump` branch, patch firmware, install and reboot.
+Checkout `synth-pcm-dump` branch and patch the firmware and install.
+
+(If you currently have synth firmware installed, the header will need modifying to look like synth firmware).
+
+Before rebooting, remove the SD card to make sure samples will be loaded from flash.
 
 It will look like it's booting into standard sampler firmware.
 
