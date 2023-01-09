@@ -106,6 +106,23 @@ Then follow [RPi and OpenOCD](https://github.com/bangcorrupt/hacktribe/wiki/Debr
 
 ## RPi and OpenOCD
 
+### Modify Power Switch
+
+When the device powers up, the power only stays on once the firmware app is running.  
+
+This may happen when it crashes, but won't happen when it starts up with a debugger attached.  
+
+Connect a switch across J4, the unpopulated 2 pin header shown near the top right of [this photo](https://i.imgur.com/5NEsvve.jpeg), to the right of C202 and C137.  
+
+The motherboard will need removing to reach it, but if you put the switch on some long thin wires you can replace the motherboard after.  
+
+Each time the device is powered up while debricking, use the toggle switch instead of the power button.  This will keep the power supply active.   
+
+Once the firmware app starts booting, turn the toggle switch off or it will shutdown as soon as it has booted, thinking the power switch is held.
+
+<br/>
+
+
 ### Install and Setup
 
 Install OpenOCD and connect RPi GPIO to e2 CPU JTAG  Header (J9).
