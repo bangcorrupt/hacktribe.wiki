@@ -112,7 +112,7 @@ When the device powers up, the power only stays on once the firmware app is runn
 
 This may happen when it crashes, but won't happen when it starts up with a debugger attached.  
 
-Connect a switch across J4, the unpopulated 2 pin header shown near the top right of [this photo](https://i.imgur.com/5NEsvve.jpeg), to the right of C202 and C137.  
+Connect a toggle switch across J4, the unpopulated 2 pin header shown near the top right of [this photo](https://i.imgur.com/5NEsvve.jpeg), to the right of C202 and C137.  
 
 The motherboard will need removing to reach it, but if you put the switch on some long thin wires you can replace the motherboard after.  
 
