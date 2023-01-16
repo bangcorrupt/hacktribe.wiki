@@ -149,6 +149,6 @@ Install hacktribe, boot and import edited e2sSample.all.
 
 ### Get factory samples from e2 synth
 
-See [Dump-Synth-PCM-Samples](https://github.com/bangcorrupt/hacktribe/wiki/Dump-Synth-PCM-Samples) and [#77](../discussions/71).
+See [Dump-Synth-PCM-Samples](https://github.com/bangcorrupt/hacktribe/wiki/Dump-Synth-PCM-Samples) and [#77](../discussions/77).
 
 
