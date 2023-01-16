@@ -21,6 +21,23 @@ Once patched, the firmware will run on either device.
 
 <br/>
 
+
+### Patch with a script
+
+Complete [Prepare Files](#prepare-files) step above.
+
+Install dependencies:
+
+    pip install argparse bsdiff4
+
+Run `e2-firmware-patch.py` script to patch the firmware automatically:
+
+    python scripts/e2-firmware-patch.py
+
+If installing to factory synth (grey or blue), use `-e` flag to also modify file header.
+
+<br/>
+
 ### Patch with a GUI
 
 Complete [Prepare Files](#prepare-files) step above.
@@ -36,21 +53,6 @@ In that case, run the [executable](https://github.com/bangcorrupt/hacktribe-edit
 See [this comment](https://github.com/bangcorrupt/hacktribe/discussions/41#discussioncomment-4700681) for why it doesn't work and how to fix it.
 
 <br/>
-
-
-### Patch with a script
-
-Complete [Prepare Files](#prepare-files) step above.
-
-Install dependencies:
-
-    pip install argparse bsdiff4
-
-Run `e2-firmware-patch.py` script to patch the firmware automatically:
-
-    python scripts/e2-firmware-patch.py
-
-If installing to factory synth (grey or blue), use `-e` flag to also modify file header.
    
 
 You should see:
