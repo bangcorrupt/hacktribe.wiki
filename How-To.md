@@ -132,7 +132,7 @@ Edit any existing e2sSample.all files to start at slot >=501 to prevent memory e
 
 ## Factory Samples
 
-Add factory samples from e2 sampler:
+### Add factory samples from e2 sampler
 
 Install factory sampler firmware to sampler hardware (black or red).
 
@@ -144,7 +144,11 @@ Use a computer to edit the e2sSample.all file so the first sample is in slot 501
 
 Install hacktribe, boot and import edited e2sSample.all.
 
+<br/>
 
 
+### Get factory samples from e2 synth
+
+See [Dump-Synth-PCM-Samples](https://github.com/bangcorrupt/hacktribe/wiki/Dump-Synth-PCM-Samples) and [#77](../discussions/71).
 
 
