@@ -46,15 +46,12 @@ See [#70](../discussions/70).
 
 #### Error, invalid file!
 
-That error message usually means the file has the wrong device ID in the header.  
+This usually means the file has the wrong device ID in the header.  
 
 If you are installing Hacktribe from synth firmware you will need to edit the header to look like the sampler firmware. 
 
     python e2-header.py SYSTEM.VSB sampler
 
-The synth only see files under the `KORG/electribe` directory, 
-
-check the hacked SYSTEM.VSB is at the correct location: `KORG/electribe/System/SYSTEM.VSB`.
 
 <br/>
 
