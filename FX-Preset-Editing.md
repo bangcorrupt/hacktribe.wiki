@@ -1,0 +1,1 @@
+See [FX-Preset-Editing](https://github.com/bangcorrupt/hacktribe-editor/wiki/FX-Preset-Editing) in the [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe-editor/tree/ht-cli) wiki.
