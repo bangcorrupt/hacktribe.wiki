@@ -48,9 +48,9 @@ See [#70](../discussions/70).
 
 This usually means the file has the wrong device ID in the header.  
 
-If you are installing Hacktribe from synth firmware you will need to edit the header to look like the sampler firmware. 
+If you are installing Hacktribe from synth firmware you will need to edit the header to look like the synth firmware. 
 
-    python e2-header.py SYSTEM.VSB sampler
+    python e2-header.py SYSTEM.VSB synth
 
 
 <br/>
