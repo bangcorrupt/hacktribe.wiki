@@ -28,7 +28,9 @@ Apply the latest patch to factory **sampler** firmware **2.02** every time.
 
 You can upgrade hacktribe without flashing back to factory firmware.  
 
-Firmware update file must be at path `KORG/hacktribe/System/SYSTEM.VSB`.  
+Firmware update file must be at path `KORG/hacktribe/System/SYSTEM.VSB`.
+
+There is no need to edit the file header if hacktribe or the sampler firmware is currently installed.
 
 <br/>
 
