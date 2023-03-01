@@ -21,6 +21,21 @@ Once patched, the firmware will run on either device.
 
 <br/>
 
+### Patch with a GUI
+
+Complete [Prepare Files](#prepare-files) step above.
+
+Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe-editor).
+
+Follow the instructions in the app, pay attention to the log output in the text box.
+
+Installation may fail on Windows.  
+
+In that case, run the [executable](https://github.com/bangcorrupt/hacktribe-editor/blob/main/hacktribe-gui.exe) found in the repo at `hacktribe-editor/hacktribe-gui.exe`.
+
+See [this comment](https://github.com/bangcorrupt/hacktribe/discussions/41#discussioncomment-4700681) for why it doesn't work and how to fix it.
+
+<br/>
 
 ### Patch with a script
 
@@ -35,22 +50,6 @@ Run `e2-firmware-patch.py` script to patch the firmware automatically:
     python scripts/e2-firmware-patch.py
 
 If installing to factory synth (grey or blue), use `-e` flag to also modify file header.
-
-<br/>
-
-### Patch with a GUI
-
-Complete [Prepare Files](#prepare-files) step above.
-
-Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe-editor).
-
-Follow the instructions in the app, pay attention to the log output in the text box.
-
-Installation may fail on Windows.  
-
-In that case, run the [executable](https://github.com/bangcorrupt/hacktribe-editor/blob/main/hacktribe-gui.exe) found in the repo at `hacktribe-editor/hacktribe-gui.exe`.
-
-See [this comment](https://github.com/bangcorrupt/hacktribe/discussions/41#discussioncomment-4700681) for why it doesn't work and how to fix it.
 
 <br/>
    
@@ -75,7 +74,10 @@ You should see:
     Copy 'hacked-SYSTEM.VSB' to 'SD:/KORG/electribe sampler/System/SYSTEM.VSB' and update firmware.
 
 
+
+
 <br/>
+
 
 ### Patch manually
 
