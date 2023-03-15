@@ -74,6 +74,7 @@ You should see:
     Copy 'hacked-SYSTEM.VSB' to 'SD:/KORG/electribe sampler/System/SYSTEM.VSB' and update firmware.
 
 
+The hashes for target and destination files should match each other (they will be different from those shown above).  If you see `Firmware patched successfully`, the hashes match and the firmware is patched correctly.
 
 
 <br/>
@@ -98,6 +99,10 @@ You should see:
     SYSTEM.VSB: OK
     hacked-SYSTEM.VSB: OK
 	
+
+If you see `OK` for both files, the hashes match and the firmware is patched correctly.
+
+<br/>
 
 Edit header (only if installing on e2 synth):
     
