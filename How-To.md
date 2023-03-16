@@ -214,7 +214,7 @@ Edit the header of factory synth firmware version 2.02 to look like sampler firm
 
     python e2-header.py SYSTEM.VSB sampler
 
-Put the firmware update file at `KORG/electribe/System/SYSTEM.VSB`
+Put the firmware update file at `KORG/electribe sampler/System/SYSTEM.VSB`
 
 <br/>
 
