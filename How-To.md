@@ -159,3 +159,63 @@ Install hacktribe, boot and import edited e2sSample.all.
 See [Dump-Synth-PCM-Samples](https://github.com/bangcorrupt/hacktribe/wiki/Dump-Synth-PCM-Samples) and [#77](../discussions/77).
 
 
+<br/>
+
+
+## Revert to Factory Firmware
+
+Reverting to the factory firmware has minor differences depending on Hacktribe version and original firmware type.
+
+Since commit [3d31b7c](https://github.com/bangcorrupt/hacktribe/commit/3d31b7c92ba5616ffd67d1dc6c8739816813da00), Hacktribe will look for files under the `hacktribe` directory.  
+
+In earlier versions, Hacktribe looked for files under the `electribe sampler` directory.
+
+If you don't know which version of Hacktribe is installed, use both paths or update to the latest Hacktribe.
+
+If reverting to synth firmware, the header of the firmware update file will need editing to look like sampler firmware.
+
+There is a [script](https://github.com/bangcorrupt/hacktribe/blob/main/scripts/e2-header.py) to edit the file header.
+
+<br/>
+
+### Factory Sampler
+
+##### For newer versions of Hacktribe:
+
+Just install the factory sampler firmware version 2.02, no editing necessary.
+
+Put the firmware update file at `KORG/hacktribe/System/SYSTEM.VSB`
+
+<br/>
+
+##### For older versions of Hacktribe:
+
+Just install the factory sampler firmware version 2.02, no editing necessary.
+
+Put the firmware update file at `KORG/electribe sampler/System/SYSTEM.VSB`
+
+<br/>
+
+### Factory Synth
+
+##### For newer versions of Hacktribe:
+
+Edit the header of factory synth firmware version 2.02 to look like sampler firmware:
+
+    python e2-header.py SYSTEM.VSB sampler
+
+Put the firmware update file at `KORG/hacktribe/System/SYSTEM.VSB`
+
+<br/>
+
+##### For older versions of Hacktribe:
+
+Edit the header of factory synth firmware version 2.02 to look like sampler firmware:
+
+    python e2-header.py SYSTEM.VSB sampler
+
+Put the firmware update file at `KORG/electribe/System/SYSTEM.VSB`
+
+<br/>
+
+
