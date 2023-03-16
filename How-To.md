@@ -182,7 +182,7 @@ There is a [script](https://github.com/bangcorrupt/hacktribe/blob/main/scripts/e
 
 ##### For newer versions of Hacktribe:
 
-Just install the factory sampler firmware version 2.02, no editing necessary.
+Just install factory sampler firmware version 2.02, no editing necessary.
 
 Put the firmware update file at `KORG/hacktribe/System/SYSTEM.VSB`
 
@@ -190,7 +190,7 @@ Put the firmware update file at `KORG/hacktribe/System/SYSTEM.VSB`
 
 ##### For older versions of Hacktribe:
 
-Just install the factory sampler firmware version 2.02, no editing necessary.
+Just install factory sampler firmware version 2.02, no editing necessary.
 
 Put the firmware update file at `KORG/electribe sampler/System/SYSTEM.VSB`
 
