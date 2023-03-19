@@ -36,13 +36,7 @@ There is no need to edit the file header if hacktribe or the sampler firmware is
 
 #### How can I restore the factory firmware?
 
-For sampler, just install the factory firmware.  
-
-For synth, edit the header of factory `SYSTEM.VSB` to look like sampler firmware, then install.
-
-Firmware update file must be at path `KORG/hacktribe/System/SYSTEM.VSB`.  
-
-See [#70](../discussions/70).
+See [Revert to Factory Firmware](https://github.com/bangcorrupt/hacktribe/wiki/How-To#revert-to-factory-firmware) and [#70](../discussions/70).
 
 <br/>
 
