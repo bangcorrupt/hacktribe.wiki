@@ -3,6 +3,13 @@
 See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known issues.
 
 If these instructions don't make sense, see [#41](../discussions/41).
+
+Complete [Prepare Files](https://github.com/bangcorrupt/hacktribe/wiki/How-To#prepare-files), then follow either [Patch with a GUI](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-with-a-gui) or [Patch with a Script](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-with-a-script) or [Patch Manually](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-manually).
+
+Apply patch to Electribe **Sampler** firmware version **2.02** only.  
+
+Once patched, the firmware will run on either device.
+
 <br/>
 
 ### Prepare Files
@@ -15,9 +22,7 @@ Clone the repo, including submodules:
 
 Download Electribe 2 **Sampler** firmware version **2.02** and move `SYSTEM.VSB` to `hacktribe` directory.
 
-Apply patch to Electribe **Sampler** firmware version **2.02** only.  
 
-Once patched, the firmware will run on either device.
 
 <br/>
 
