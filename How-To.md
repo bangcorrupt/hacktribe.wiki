@@ -4,6 +4,10 @@ See [Bugs](../issues?q=is%3Aopen+is%3Aissue+label%3Abug) for a list of known iss
 
 If these instructions don't make sense, see [#41](../discussions/41).
 
+You may want to [export the factory samples](https://github.com/bangcorrupt/hacktribe/wiki/How-To#factory-samples) before continuing.
+
+You may need to [refactor existing patterns](https://github.com/bangcorrupt/hacktribe/discussions/61#discussioncomment-4502488), as oscillators and samples will be in different slots after patching.
+
 Complete [Prepare Files](https://github.com/bangcorrupt/hacktribe/wiki/How-To#prepare-files), then follow either [Patch with a GUI](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-with-a-gui) or [Patch with a Script](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-with-a-script) or [Patch Manually](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-manually).
 
 Apply patch to Electribe **Sampler** firmware version **2.02** only.  
