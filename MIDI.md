@@ -5,6 +5,10 @@ Control mapping may change without notice, but the general schema should remain 
 
 NRPN MSB is used for category (panel control, groove edit, fx edit, etc...).
 
+Physical controls send NRPN messages, reception of controls is not implemented yet.
+
+Only FX editing is currently implemented for received NRPN.
+
 
 <br/>
 
@@ -58,10 +62,14 @@ CC messages are only sent when the value changes.  Once a pad mode and control p
 
 #### NRPN Categories
 
-    Transmit / Receive
+    Transmit:
 
-    Panel Control       0x00
-    FX Edit             0x01
+        Panel Control       0x00
+
+
+    Receive:
+
+        FX Edit             0x01
 
 <br/>
 
