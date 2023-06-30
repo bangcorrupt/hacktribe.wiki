@@ -185,6 +185,10 @@ If reverting to synth firmware, the header of the firmware update file will need
 
 There is a [script](https://github.com/bangcorrupt/hacktribe/blob/main/scripts/e2-header.py) to edit the file header.
 
+The original samples are still stored in the flash, when the factory firmware is installed they will be loaded correctly. 
+
+A compressed backup of the factory patterns and global settings is also stored in the flash, a factory reset will restore them.
+
 <br/>
 
 ### Factory Sampler
