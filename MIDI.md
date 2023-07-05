@@ -187,7 +187,7 @@ See [FX Preset Editing](https://github.com/bangcorrupt/hacktribe-editor/wiki/FX-
     FX Control Map parameters:
         Index    Parameter        Values
 
-        0        Map slot         0-9 (10 slots per preset, freely assignable between the 2 FX slots).
+        0        Map slot         0-9 (10 slots per preset).
         1        Source Control   See below.
         2        Target param     Index of paramter in FX preset.
         3        Min value        Value when source control is at minimum.
