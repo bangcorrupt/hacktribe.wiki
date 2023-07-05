@@ -70,6 +70,7 @@ CC messages are only sent when the value changes.  Once a pad mode and control p
     Receive:
 
         FX Edit             0x01
+        FX Control Map      0x02
 
 <br/>
 
@@ -161,9 +162,48 @@ CC messages are only sent when the value changes.  Once a pad mode and control p
     
 #### FX Edit
 
+It's probably easier to edit FX using [`ht-cli`](https://github.com/bangcorrupt/hacktribe-editor/tree/ht-cli) than to send NRPN directly.
+
     Receive
 
     NRPN-MSB    0x01
     NRPN-LSB    FX Slot (0x00-0x20, 2 per part, one for MFX)
     DATA-MSB    Parameter Index
     DATA-LSB    Value
+
+See [FX Preset Editing](https://github.com/bangcorrupt/hacktribe-editor/wiki/FX-Preset-Editing) to get details of available parameters.
+
+<br/>
+
+#### FX Control Map
+
+    Receive
+
+    NRPN-MSB    0x02
+    NRPN-LSB    FX Slot (0x00-0x20, 2 per part, one for MFX)
+    DATA-MSB    FX Control Map parameter index
+    DATA-LSB    FX Control Map parameter value
+
+    FX Control Map parameters:
+        Index    Parameter        Values
+
+        0        Map slot         0-9 (10 slots per preset, freely assignable between the 2 FX slots).
+        1        Source Control   See below.
+        2        Target param     Index of paramter in FX preset.
+        3        Min value        Value when source control is at minimum.
+        4        Max value        Value when source control is at maximum.
+
+    FX Map source controls:
+        Index    Control
+
+        1        MFX XY Pad touched
+        2        MFX X | IFX Edit
+        3        MFX Y
+        4        MFX X Upper | IFX Edit Upper
+        5        MFX X Lower | IFX Edit Lower    (Inverted, 0=Max value)
+        6        MFX Y Upper
+        7        MFX Y Lower (Inverted, 0=Max value)
+
+        10       Play / Start    (Writes MAX value on sequence start, useful to reset phase).
+        
+
