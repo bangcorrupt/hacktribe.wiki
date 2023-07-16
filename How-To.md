@@ -32,8 +32,6 @@ Download Electribe 2 **Sampler** firmware version **2.02** and move `SYSTEM.VSB`
 
 ### Patch with a GUI
 
-Complete [Prepare Files](#prepare-files) step above.
-
 Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe-editor).
 
 Follow the instructions in the app, pay attention to the log output in the text box.
