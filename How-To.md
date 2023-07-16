@@ -42,7 +42,6 @@ Installation may fail on Windows.
 
 In that case, run the [executable](https://github.com/bangcorrupt/hacktribe-editor/blob/main/hacktribe-gui.exe) found in the repo at `hacktribe-editor/hacktribe-gui.exe`.
 
-See [this comment](https://github.com/bangcorrupt/hacktribe/discussions/41#discussioncomment-4700681) for why it doesn't work and how to fix it.
 
 <br/>
 
