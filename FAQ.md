@@ -36,7 +36,7 @@ There is no need to edit the file header if hacktribe or the sampler firmware is
 
 #### How can I restore the factory firmware?
 
-See [Revert to Factory Firmware](https://github.com/bangcorrupt/hacktribe/wiki/How-To#revert-to-factory-firmware) and [#70](../discussions/70).
+See [Revert to Factory Firmware](https://github.com/bangcorrupt/hacktribe/wiki/How-To#revert-to-factory-firmware) and [#70](../discussions/70), particularly [this comment](https://github.com/bangcorrupt/hacktribe/discussions/70#discussioncomment-6471355).
 
 <br/>
 
