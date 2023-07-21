@@ -5,11 +5,14 @@ Electribe 2 hacks, based on sampler firmware version 2.02.
 - Sampling
 - Filters
 - Oscillators
+- New MFX
+- FX preset editing
 - More IFX, grooves, scales
-- Import/Export IFX, grooves
+- Import/Export FX, grooves
 - Expanded MIDI implementation
 - Custom init pattern
 - Supports synth and sampler hardware
+
 
 See a list of [demo videos](https://github.com/bangcorrupt/hacktribe/wiki/Features#demo-videos) in the [wiki](https://github.com/bangcorrupt/hacktribe/wiki).
 
