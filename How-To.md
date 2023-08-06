@@ -8,112 +8,12 @@ You may want to [export the factory samples](https://github.com/bangcorrupt/hack
 
 You may need to [refactor existing patterns](https://github.com/bangcorrupt/hacktribe/discussions/61#discussioncomment-4502488), as oscillators and samples will be in different slots after patching.
 
-Complete [Prepare Files](https://github.com/bangcorrupt/hacktribe/wiki/How-To#prepare-files), then follow either [Patch with a GUI](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-with-a-gui) or [Patch with a Script](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-with-a-script) or [Patch Manually](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-manually).
-
-Apply patch to Electribe **Sampler** firmware version **2.02** only.  
-
-Once patched, the firmware will run on either device.
 
 <br/>
 
-### Prepare Files
+### Patching Tutorial
 
-Clone the repo, including submodules:
-
-    git clone --recursive https://github.com/bangcorrupt/hacktribe.git
-    cd hacktribe
-
-
-Download Electribe 2 **Sampler** firmware version **2.02** and move `SYSTEM.VSB` to `hacktribe` directory.
-
-
-
-<br/>
-
-### Patch with a GUI
-
-Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe-editor).
-
-Follow the instructions in the app, pay attention to the log output in the text box.
-
-Installation may fail on Windows.  
-
-In that case, run the [executable](https://github.com/bangcorrupt/hacktribe-editor/blob/main/hacktribe-gui.exe) found in the repo at `hacktribe-editor/hacktribe-gui.exe`.
-
-
-<br/>
-
-### Patch with a script
-
-Complete [Prepare Files](#prepare-files) step above.
-
-Install dependencies:
-
-    pip install argparse bsdiff4
-
-Run `e2-firmware-patch.py` script to patch the firmware automatically:
-
-    python scripts/e2-firmware-patch.py
-
-If installing to factory synth (grey or blue), use `-e` flag to also modify file header.
-
-<br/>
-   
-
-You should see:
-
-    Hacktribe firmware patcher.
-
-    https://github.com/bangcorrupt/hacktribe
-
-    Source file hash                 : 1d0f0689d5a12c8a8bde9f821f2a59adc5f6cd6012ddb201ebb192b72468a646 
-
-    Electribe 2 Sampler firmware version 2.02 found.
-
-    Patching firmware for Electribe 2 Sampler...
-
-    Target file hash                 : 42aca7cd6451e82628f3af7aa3e9361496b658aea6369a26a8d744cbf17bba7e
-    Destination file hash            : 42aca7cd6451e82628f3af7aa3e9361496b658aea6369a26a8d744cbf17bba7e 
-
-    Firmware patched successfully.
-
-    Copy 'hacked-SYSTEM.VSB' to 'SD:/KORG/electribe sampler/System/SYSTEM.VSB' and update firmware.
-
-
-The hashes for target and destination files should match each other (they will be different from those shown above).  If you see `Firmware patched successfully`, the hashes match and the firmware is patched correctly.
-
-
-<br/>
-
-
-### Patch manually
-
-Alternatively, apply the patch manually:
-
-    sha256sum -c hash/SYSTEM.VSB.sha
-    bspatch SYSTEM.VSB hacked-SYSTEM.VSB patch/hacktribe-2.patch
-    sha256sum -c hash/hacked-SYSTEM.VSB.sha
-
-**Make sure both checksums match, otherwise you get a brick.** [<-- That's important.](https://github.com/bangcorrupt/hacktribe/discussions/66#discussioncomment-1949921)
-
-[^^ That's really important. ^^](https://github.com/bangcorrupt/hacktribe/discussions/79#discussioncomment-1976207)
-
-[What the hash is a checksum?](https://github.com/bangcorrupt/hacktribe/wiki/FAQ#what-the-hash-is-a-checksum)
-
-You should see:
-
-    SYSTEM.VSB: OK
-    hacked-SYSTEM.VSB: OK
-	
-
-If you see `OK` for both files, the hashes match and the firmware is patched correctly.
-
-<br/>
-
-Edit header (only if installing on e2 synth):
-    
-    python scripts/e2-header.py hacked-SYSTEM.VSB sampler
-
+Follow the [Hacktribe Tutorial](https://github.com/bangcorrupt/hacktribe-tutorial) to get the patched firmware files.
 
 <br/>
 
@@ -228,4 +128,110 @@ Put the firmware update file at `KORG/electribe sampler/System/SYSTEM.VSB`
 
 <br/>
 
+## Other ways to patch
 
+Complete [Prepare Files](https://github.com/bangcorrupt/hacktribe/wiki/How-To#prepare-files), then follow either [Patch with a GUI](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-with-a-gui) or [Patch with a Script](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-with-a-script) or [Patch Manually](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-manually).
+
+Apply patch to Electribe **Sampler** firmware version **2.02** only.  
+
+Once patched, the firmware will run on either device.
+
+<br/>
+
+### Prepare Files
+
+Clone the repo, including submodules:
+
+    git clone --recursive https://github.com/bangcorrupt/hacktribe.git
+    cd hacktribe
+
+
+Download Electribe 2 **Sampler** firmware version **2.02** and move `SYSTEM.VSB` to `hacktribe` directory.
+
+
+
+<br/>
+
+### Patch with a GUI
+
+Install [Hacktribe Editor](https://github.com/bangcorrupt/hacktribe-editor).
+
+Follow the instructions in the app, pay attention to the log output in the text box.
+
+Installation may fail on Windows.  
+
+In that case, run the [executable](https://github.com/bangcorrupt/hacktribe-editor/blob/main/hacktribe-gui.exe) found in the repo at `hacktribe-editor/hacktribe-gui.exe`.
+
+
+<br/>
+
+### Patch with a script
+
+Complete [Prepare Files](#prepare-files) step above.
+
+Install dependencies:
+
+    pip install argparse bsdiff4
+
+Run `e2-firmware-patch.py` script to patch the firmware automatically:
+
+    python scripts/e2-firmware-patch.py
+
+If installing to factory synth (grey or blue), use `-e` flag to also modify file header.
+
+<br/>
+   
+
+You should see:
+
+    Hacktribe firmware patcher.
+
+    https://github.com/bangcorrupt/hacktribe
+
+    Source file hash                 : 1d0f0689d5a12c8a8bde9f821f2a59adc5f6cd6012ddb201ebb192b72468a646 
+
+    Electribe 2 Sampler firmware version 2.02 found.
+
+    Patching firmware for Electribe 2 Sampler...
+
+    Target file hash                 : 42aca7cd6451e82628f3af7aa3e9361496b658aea6369a26a8d744cbf17bba7e
+    Destination file hash            : 42aca7cd6451e82628f3af7aa3e9361496b658aea6369a26a8d744cbf17bba7e 
+
+    Firmware patched successfully.
+
+    Copy 'hacked-SYSTEM.VSB' to 'SD:/KORG/electribe sampler/System/SYSTEM.VSB' and update firmware.
+
+
+The hashes for target and destination files should match each other (they will be different from those shown above).  If you see `Firmware patched successfully`, the hashes match and the firmware is patched correctly.
+
+
+<br/>
+
+
+### Patch manually
+
+Alternatively, apply the patch manually:
+
+    sha256sum -c hash/SYSTEM.VSB.sha
+    bspatch SYSTEM.VSB hacked-SYSTEM.VSB patch/hacktribe-2.patch
+    sha256sum -c hash/hacked-SYSTEM.VSB.sha
+
+**Make sure both checksums match, otherwise you get a brick.** [<-- That's important.](https://github.com/bangcorrupt/hacktribe/discussions/66#discussioncomment-1949921)
+
+[^^ That's really important. ^^](https://github.com/bangcorrupt/hacktribe/discussions/79#discussioncomment-1976207)
+
+[What the hash is a checksum?](https://github.com/bangcorrupt/hacktribe/wiki/FAQ#what-the-hash-is-a-checksum)
+
+You should see:
+
+    SYSTEM.VSB: OK
+    hacked-SYSTEM.VSB: OK
+	
+
+If you see `OK` for both files, the hashes match and the firmware is patched correctly.
+
+<br/>
+
+Edit header (only if installing on e2 synth):
+    
+    python scripts/e2-header.py hacked-SYSTEM.VSB sampler
