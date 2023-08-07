@@ -70,6 +70,8 @@ See [Dump-Synth-PCM-Samples](https://github.com/bangcorrupt/hacktribe/wiki/Dump-
 
 ## Revert to Factory Firmware
 
+Follow the [Hacktribe Tutorial](https://github.com/bangcorrupt/hacktribe-tutorial) to get the patched firmware files.
+
 Reverting to the factory firmware has minor differences depending on Hacktribe version and original firmware type.
 
 Since commit [3d31b7c](https://github.com/bangcorrupt/hacktribe/commit/3d31b7c92ba5616ffd67d1dc6c8739816813da00), Hacktribe will look for files under the `hacktribe` directory.  
