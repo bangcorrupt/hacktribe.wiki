@@ -36,6 +36,8 @@ There is no need to edit the file header if hacktribe or the sampler firmware is
 
 #### How can I restore the factory firmware?
 
+Follow the [Hacktribe Tutorial](https://github.com/bangcorrupt/hacktribe-tutorial) to get the patched firmware files.
+
 See [Revert to Factory Firmware](https://github.com/bangcorrupt/hacktribe/wiki/How-To#revert-to-factory-firmware) and [#70](../discussions/70), particularly [this comment](https://github.com/bangcorrupt/hacktribe/discussions/70#discussioncomment-6471355).
 
 <br/>
@@ -77,6 +79,8 @@ To patch manually try [bsdiff for Windows](https://www.pokorra.de/coding/bsdiff.
 
 
 #### How to apply the patch for a total noob?
+
+Follow the [Hacktribe Tutorial](https://github.com/bangcorrupt/hacktribe-tutorial) to get the patched firmware files.
 
 See [#41](../discussions/41).
 
