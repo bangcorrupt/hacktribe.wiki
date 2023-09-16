@@ -32,6 +32,8 @@ Firmware update file must be at path `KORG/hacktribe/System/SYSTEM.VSB`.
 
 There is no need to edit the file header if hacktribe or the sampler firmware is currently installed.
 
+See [#281](../discussions/281).
+
 <br/>
 
 #### How can I restore the factory firmware?
