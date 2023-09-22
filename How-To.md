@@ -112,7 +112,9 @@ Put the firmware update file at `KORG/electribe sampler/System/SYSTEM.VSB`
 
 #### For newer versions of Hacktribe:
 
-Edit the header of factory synth firmware version 2.02 to look like sampler firmware:
+Use the [Hacktribe Tutorial](https://github.com/bangcorrupt/hacktribe-tutorial) to get `synth-revert-SYSTEM.VSB`.
+
+Alternatively, edit the header of factory synth firmware version 2.02 to look like sampler firmware:
 
     python e2-header.py SYSTEM.VSB sampler
 
@@ -122,7 +124,9 @@ Put the firmware update file at `KORG/hacktribe/System/SYSTEM.VSB`
 
 #### For older versions of Hacktribe:
 
-Edit the header of factory synth firmware version 2.02 to look like sampler firmware:
+Use the [Hacktribe Tutorial](https://github.com/bangcorrupt/hacktribe-tutorial) to get `synth-revert-SYSTEM.VSB`.
+
+Alternatively, edit the header of factory synth firmware version 2.02 to look like sampler firmware:
 
     python e2-header.py SYSTEM.VSB sampler
 
