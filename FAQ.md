@@ -109,6 +109,14 @@ and [#77](https://github.com/bangcorrupt/hacktribe/discussions/77).
 
 <br/>
 
+#### Card format error
+
+There were some bugs with card formatting when I changed the path from `KORG/electribe sampler` to `KORG/hacktribe`. 
+
+See [#298](https://github.com/bangcorrupt/hacktribe/issues/298).
+
+<br/>
+
 #### I can't import my samples.
 
 Edit the `e2sSample.all` file so the first sample is in slot 501.
