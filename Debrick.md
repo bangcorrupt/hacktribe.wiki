@@ -16,6 +16,8 @@ See [RPi and OpenOCD](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-
 
 _It may be easier to read the full flash contents from a working electribe and write it to the bricked electribe._
 
+_It may also be possible to read the flash from the bricked electribe, edit it with the correct firmware and write it back._
+
 _See [RPi and FlashROM](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-flashrom) below._
 
 <br/>
