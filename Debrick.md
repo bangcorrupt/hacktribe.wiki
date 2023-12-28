@@ -203,7 +203,7 @@ Halt the processor and dump the bootloader from On Chip RAM at 0x80000000:
     > halt
     > dump_image SBL.bin 0x80000000 0x5e40
 
-With openocd still attached, power off bricked electribe and power it back on. 
+With openocd still running, power off bricked electribe and power it back on. 
 
 Then stop openocd with `Ctl`+`C` and run it again.  
 
