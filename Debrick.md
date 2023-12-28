@@ -244,7 +244,7 @@ Resume the processor and the factory firmware should boot correctly:
 
     > resume
 
-As soon as you see the logo, switch off the toggle switch soldered across J4 (do not disconnect the power).  
+When the logo appears, switch off the toggle switch soldered across J4 (do not disconnect the power).  
 
 If the switch remains closed, the firmware will think the power button is held down and will shutdown as soon as it is finished booting.
 
