@@ -255,6 +255,22 @@ Once booted, use built in firmware update function to write firmware to flash be
 
 ## RPi and FlashROM
 
-Couldn't get clean write using cheap connectors.
+Reading and writing the SPI flash directly is probably easier than getting a debugger set up.
 
-Test again using Pomona 5250.
+When I tried this using cheap connectors I couldn't get a clean write and ended up corrupting the bootloader as well.
+
+I have used this process on other devices without issues.
+
+Use a Pomona 5250 clip and keep the wires as short as possible.  
+
+Read the full contents of the flash using FlashROM.  Read at least 3 times (ideally more) and make sure every read is the same.
+
+If you have a working electribe, read the flash and write it to the bricked electribe.
+
+If not, read the flash from the bricked electribe, then edit it to contain the correct firmware.
+
+Remove the header from the firmware update file, then write it to 0x20000 in the binary read from the flash.
+
+Write the result back to the flash.
+
+This will only work if only the firmware section of the flash was corrupt.  
