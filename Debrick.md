@@ -273,4 +273,4 @@ Remove the header from the firmware update file, then write it to 0x20000 in the
 
 Write the result back to the flash.
 
-This will only work if only the firmware section of the flash was corrupt.  
+This will only work if only the app section of the flash was corrupt.  
