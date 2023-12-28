@@ -266,7 +266,9 @@ I have used this process on other devices without issues.
 
 Use a Pomona 5250 clip and keep the wires as short as possible.  
 
-Read the full contents of the flash using FlashROM.  Read at least 3 times (ideally more) and make sure every read is the same.
+Read the full contents of the flash using FlashROM.  
+
+Read at least 3 times (ideally more) and make sure every read is the same.
 
 If you have a working electribe, read the flash and write it to the bricked electribe.
 
