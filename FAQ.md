@@ -135,6 +135,16 @@ If this directory does not exist, many file operations will fail.
 
 <br/>
 
+#### The factory patterns sound wrong.
+
+If you have the patterns from the sampler and the samples from the sampler, 
+
+you can use [this script](https://github.com/bangcorrupt/hacktribe/blob/main/scripts/e2pat_shift.py) to edit the patterns.
+
+See [this comment](https://github.com/bangcorrupt/hacktribe/discussions/61#discussioncomment-4502488).
+
+<br/>
+
 #### I think I found a bug.
 
 Post a bug report in the [Issues](../issues) section.
