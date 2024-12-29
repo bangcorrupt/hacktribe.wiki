@@ -32,6 +32,8 @@ Commands marked '>' should be executed in the openocd shell.
 
 Depending on your system configuration, `openocd` command may require `sudo` privileges.
 
+See [discussion #348](https://github.com/bangcorrupt/hacktribe/discussions/348).
+
 <br/>
 
 
@@ -100,15 +102,13 @@ Once the app has booted, first run the built in update function with BOOT.VSB to
 
 Then follow [RPi and OpenOCD](https://github.com/bangcorrupt/hacktribe/wiki/Debrick#rpi-and-openocd), using SYSTEM.VSB to write the app to flash.
 
-
-
-
 <br/>
-
 
 ## RPi and OpenOCD
 
 ### Modify Power Switch
+
+_In some cases this may not be necessary.  If you can load and execute the main application from the initial crashed state you shouldn't need to modify the power switch._
 
 When the device powers up, the power only stays on once the firmware app is running.  
 
@@ -155,13 +155,15 @@ Using pin numbers by physical location:
     TDI <---> 19
     TDO <---> 21
 
+Depending on your Raspberry Pi version, you may need to edit the values for `bcm2835gpio_peripheral_base`, `bcm2835gpio_speed_coeffs` and `adapter speed` in `openocd.cfg`.
+
 <br/>
 
 ### Prepare SD Card
 
 Prepare SD card with SYSTEM.VSB at correct path for device.
 
-_(Ensure SYSTEM.VSB is correct firmware for device as it was from the factory)._
+_Ensure SYSTEM.VSB is correct firmware for device as it was from the factory._
 
 	
 **Factory Synth (e2, grey or blue):**
@@ -185,6 +187,8 @@ Remove the header from the firmware update file, leaving only the binary which i
 
 
 ### Get Secondary Bootloader (SBL)
+
+_In some cases this may not be necessary.  It may be possible to load and execute the main application from the initial crashed state._
 
 First we need the Secondary Bootlader, which sets up the hardware then loads the app from flash memory into external RAM.
 
@@ -213,6 +217,8 @@ This time the electribe should be waiting in the ROM bootloader (RBL) in ARM RAM
 
 ### Load and Execute SBL
 
+_In some cases this may not be necessary.  It may be possible to load and execute the main application from the initial crashed state._
+
 Halt the processor in the ROM Bootloader and load the Secondary Bootloader into On Chip RAM at 0x80000000:
 
     > halt
@@ -222,9 +228,9 @@ Set the Program Counter register to the start of the Secondary Bootloader:
 
     > reg pc 0x80000000
 
-Set a breakpoint at start of app in external RAM at 0xc0000000:
+Set a hardware breakpoint at start of app in external RAM at 0xc0000000:
 
-    > bp 0xc0000000 4
+    > bp 0xc0000000 4 hw
     
 Resume the processor and wait for it to hit the breakpoint:
 
@@ -234,11 +240,17 @@ Resume the processor and wait for it to hit the breakpoint:
 
 ### Load and Execute App
 
+_In some cases we may be able to load and execute the main application from the initial crashed state. We need to reset the instruction pointer to the start of the application after overwriting the corrupt firmware._
+
 When the SBL hands off to the app at 0xc0000000, the corrupt firmware has been loaded from the flash into external RAM but has not begun to execute.
 
 We overwrite the corrupt firmware with the factory firmware before continuing from the breakpoint:
 
     > load_image SYSTEM.bin 0xc0000000
+
+If we executed the SBL and hit a breakpoint, the instruction pointer is already at 0xc0000000.  If we are attempting this from the initial crashed state we need to reset the instruction pointer to the start of the app:
+
+    > reg pc 0xc0000000
 
 Resume the processor and the factory firmware should boot correctly:
 
