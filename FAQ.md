@@ -73,6 +73,10 @@ It might be as simple as increasing the iterator and giving it more data to read
 
 #### How can I patch the firmware from a Windows OS?
 
+Follow the [Hacktribe Tutorial](https://github.com/bangcorrupt/hacktribe-tutorial) to get the patched firmware files.
+
+Alternatively, there is an GUI tool, but it is not maintained.
+
 See [Patch with a GUI](https://github.com/bangcorrupt/hacktribe/wiki/How-To#patch-with-a-gui).
 
 To patch manually try [bsdiff for Windows](https://www.pokorra.de/coding/bsdiff.html), which appears to provide bsdiff and bspatch executables.  I haven't tried these.
